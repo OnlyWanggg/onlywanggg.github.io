@@ -1,6 +1,6 @@
 """Render the Chinese CV PDF from the same Markdown used by Jekyll.
 
-Requires markdown-it-py, Playwright, a Chrome/Chromium browser and a CJK font.
+Requires markdown-it-py, PyYAML, Playwright, a Chrome/Chromium browser and a CJK font.
 Run from any directory. Set CHROME_PATH to use a system browser.
 """
 
@@ -10,10 +10,13 @@ from pathlib import Path
 
 from markdown_it import MarkdownIt
 from playwright.sync_api import sync_playwright
+from yaml import safe_load
 
 
 SITE = Path(__file__).resolve().parents[1]
 SITE_URL = "https://onlywanggg.github.io"
+SOCIALS = safe_load((SITE / "_data/socials.yml").read_text(encoding="utf-8"))
+SCHOLAR_URL = f"https://scholar.google.com/citations?user={SOCIALS['scholar_userid']}"
 OUTPUT = SITE / "assets/pdf/Weiyi_Wang_CV_ZH.pdf"
 
 source = (SITE / "_pages/zh/cv.md").read_text(encoding="utf-8").split("---", 2)[2]
@@ -61,7 +64,7 @@ a {{ color: #213b63; text-decoration: none; }}
   <h1>王唯逸</h1>
   <p><a href="mailto:weiyi_wang@sjtu.edu.cn">weiyi_wang@sjtu.edu.cn</a> ·
   <a href="{SITE_URL}/zh/">{SITE_URL}/zh/</a> ·
-  <a href="https://scholar.google.com/citations?user=f97uNVwAAAAJ">谷歌学术</a></p>
+  <a href="{SCHOLAR_URL}">{SCHOLAR_URL}</a></p>
 </header>
 <main>{content}</main>
 </body>

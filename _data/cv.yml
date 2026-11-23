@@ -1,7 +1,7 @@
 # CV data. It is rendered on the /cv/ page by al-folio and turned into a PDF by
 # RenderCV (.github/workflows/render-cv.yml, output in assets/rendercv/rendercv_output/).
 # Keep the top level to fields RenderCV accepts: name, location, email, phone,
-# website, social_networks, sections (label / summary / address / image make RenderCV fail).
+# website, social_networks, custom_connections, sections (label / summary / address / image make RenderCV fail).
 cv:
   name: Weiyi Wang
   location: Shanghai, China
@@ -10,6 +10,10 @@ cv:
   social_networks:
     - network: GitHub
       username: OnlyWanggg
+  custom_connections:
+    - fontawesome_icon: graduation-cap
+      placeholder: "https://scholar.google.com/citations?user=f97uNVwAAAAJ"
+      url: "https://scholar.google.com/citations?user=f97uNVwAAAAJ"
 
   sections:
     Education:

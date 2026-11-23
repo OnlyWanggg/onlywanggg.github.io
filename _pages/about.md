@@ -1,6 +1,8 @@
 ---
 layout: about
 title: Home
+seo_title: Weiyi Wang (王唯逸) | Shanghai Jiao Tong University
+description: Academic homepage of Weiyi Wang (王唯逸), a master's student in computer science at Shanghai Jiao Tong University. Research, publications, demos, and CV in multimodal sensing and human–computer interaction.
 permalink: /
 profile_image: prof_pic.jpg
 subtitle: Master’s student · School of Computer Science · Shanghai Jiao Tong University

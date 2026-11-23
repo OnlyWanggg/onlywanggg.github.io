@@ -1,6 +1,6 @@
 # Weiyi Wang's homepage
 
-Source of my personal academic homepage, built with [al-folio](https://github.com/alshedivat/al-folio) v1.2 (Jekyll) and deployed to GitHub Pages by GitHub Actions. The visible design is a custom theme layer called **Signal** (see below); al-folio still provides the build pipeline, BibTeX rendering, CV rendering and search.
+Source of [Weiyi Wang's academic homepage](https://onlywanggg.github.io/) and its [Chinese edition](https://onlywanggg.github.io/zh/), built with [al-folio](https://github.com/alshedivat/al-folio) v1.2 (Jekyll) and deployed to GitHub Pages by GitHub Actions. The visible design is a custom theme layer called **Signal** (see below); al-folio still provides the build pipeline, BibTeX rendering, CV rendering and search.
 
 ## 内容在哪里改
 
@@ -31,7 +31,7 @@ Source of my personal academic homepage, built with [al-folio](https://github.co
 
 ## 中英文内容
 
-英文页面保持现有网址，中文版在 `/zh/`。导航栏自动连接同一页面的另一种语言。更新简介、项目或简历时，同步编辑 `_pages/zh/` 中的中文版，首页文字同步改 `_data/home.yml` 的 `en` / `zh`。动态在同一个 `_news/` 文件中维护英文正文和 `content_zh`。两种语言共用图片和 BibTeX，简历页均提供中英文 PDF。生成中文 PDF 需要 `markdown-it-py`、`playwright`、Chrome 或 Chromium 和中文字体。可用 `CHROME_PATH` 指定系统浏览器，或运行 `playwright install chromium`。
+英文页面保持现有网址，中文版在 `/zh/`。导航栏自动连接同一页面的另一种语言。更新简介、项目或简历时，同步编辑 `_pages/zh/` 中的中文版，首页文字同步改 `_data/home.yml` 的 `en` / `zh`。动态在同一个 `_news/` 文件中维护英文正文和 `content_zh`。 论文发表动态同时标注会议或期刊的 CCF 等级。期刊分区注明榜单、版本及学科，会议论文只填写适用的会议等级。两种语言共用图片和 BibTeX，简历页均提供中英文 PDF。生成中文 PDF 需要 `markdown-it-py`、`PyYAML`、`playwright`、Chrome 或 Chromium 和中文字体。可用 `CHROME_PATH` 指定系统浏览器，或运行 `playwright install chromium`。
 
 ## 部署（GitHub Pages）
 

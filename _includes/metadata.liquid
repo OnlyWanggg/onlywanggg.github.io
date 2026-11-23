@@ -16,6 +16,8 @@
 
 {% capture author_name %}{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}{% endcapture %}
 
+{% assign page_description = page.description | default: site.description | strip %}
+
 <!-- Standard metadata -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -26,7 +28,9 @@
   {% else %}
     {% capture title %}{{ site.title }}{% endcapture %}
   {% endif %}
-  {% if page.url == '/blog/index.html' %}
+  {% if page.seo_title %}
+    {{ page.seo_title | escape }}
+  {% elsif page.url == '/blog/index.html' %}
     {{ page.title }} | {{ title }}
   {% elsif page.title != 'blank' and page.url != '/' %}
     {% if page.title == null or page.title == '' %}
@@ -39,7 +43,7 @@
   {% endif %}
 </title>
 <meta name="author" content="{{ author_name }}">
-<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+<meta name="description" content="{{ page_description | escape }}">
 {% if page.keywords or site.keywords %}
   <meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}{% else %}{{ site.keywords }}{% endif %}">
 {% endif %}
@@ -55,9 +59,9 @@
   <!-- OpenGraph -->
   <meta property="og:site_name" content="{{ title }}">
   <meta property="og:type" content="{% if is_blog_post %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{% if page.title %}{{ title }} | {{ page.title }}{% else %}{{ title }}{% endif %}">
+  <meta property="og:title" content="{% if page.seo_title %}{{ page.seo_title | escape }}{% elsif page.title %}{{ title }} | {{ page.title }}{% else %}{{ title }}{% endif %}">
   <meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}">
-  <meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  <meta property="og:description" content="{{ page_description | escape }}">
   {% if page.og_image or site.og_image %}
     {% assign og_image_source = page.og_image | default: site.og_image %}
     {% if og_image_source contains '://' %}
@@ -72,7 +76,7 @@
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ title }}{% endif %}">
-  <meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  <meta name="twitter:description" content="{{ page_description | escape }}">
   {% if page.og_image or site.og_image %}
     <meta name="twitter:image" content="{{ og_image_url }}">
   {% endif %}
@@ -232,6 +236,47 @@
     {% endcase %}
   {% endfor %}
 
+  {% if page.layout == 'about' %}
+    {% assign profile_url = page.url | absolute_url %}
+    {% assign site_home = '/' | absolute_url %}
+    {% assign profile_image = page.profile_image | prepend: '/assets/img/' | absolute_url %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": {{ site_home | append: '#website' | jsonify }},
+            "url": {{ site_home | jsonify }},
+            "name": {{ author_name | jsonify }},
+            "alternateName": "王唯逸"
+          },
+          {
+            "@type": "ProfilePage",
+            "url": {{ profile_url | jsonify }},
+            "name": {{ page.seo_title | jsonify }},
+            "description": {{ page_description | jsonify }},
+            "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+            "isPartOf": { "@id": {{ site_home | append: '#website' | jsonify }} },
+            "mainEntity": {
+              "@type": "Person",
+              "@id": {{ site_home | append: '#person' | jsonify }},
+              "name": {{ author_name | jsonify }},
+              "alternateName": "王唯逸",
+              "url": {{ site_home | jsonify }},
+              "image": {{ profile_image | jsonify }},
+              "sameAs": {{ sameaslinks | jsonify }},
+              "affiliation": {
+                "@type": "CollegeOrUniversity",
+                "name": "Shanghai Jiao Tong University",
+                "alternateName": "上海交通大学"
+              }
+            }
+          }
+        ]
+      }
+    </script>
+  {% else %}
   <script type="application/ld+json">
     {
         "author":
@@ -250,4 +295,5 @@
         "@context": "https://schema.org"
     }
   </script>
+  {% endif %}
 {% endif %}
