@@ -1,19 +1,29 @@
 ---
-layout: page
+layout: project
 lang: zh-CN
 title: MagHarp
 permalink: /zh/projects/magharp/
-description: 复用车载无线充电器实现免接触手势识别。IMWUT / UbiComp 2026，第一作者。
+description: 复用车载无线充电器，实现免接触的手势识别。
 img: assets/img/projects/magharp_teaser.png
 project_card: true
 importance: 1
+related_publications: true
+badges:
+  - { label: "IMWUT / UbiComp 2026", tone: venue }
+  - { label: "CCF A 类", tone: accent }
+  - { label: "第一作者" }
+  - { label: "口头报告 · UbiComp/ISWC 2026", tone: warm }
+metrics:
+  - { value: "97.6%", label: "7 种手势平均准确率" }
+  - { value: "3,500", label: "手势样本" }
+  - { value: "5 × 4", label: "充电器 × 手机" }
+  - { value: "20 cm", label: "感知范围" }
+actions:
+  - { label: "论文 PDF", url: /assets/pdf/MagHarp_IMWUT2026.pdf, icon: "fa-solid fa-file-pdf", primary: true }
+  - { label: "ACM 论文原文", url: "https://doi.org/10.1145/3831984", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
-**ACM IMWUT / UbiComp（CCF A 类）** · 第一作者 · 2026 年 9 月
-
-<a class="btn btn-sm project-paper-link" href="https://doi.org/10.1145/3831984">ACM 论文原文</a>
-
-**MagHarp** 将车内已有的无线充电板用作近场电磁传感器。驾驶员可以在充电板上方做手势，接听电话或处理导航提示，无需操作触屏，也无需改装充电器或手机。{% cite wang2026magharp %}
+**MagHarp** 将车内已有的无线充电板用作近场电磁传感器。驾驶员可以在充电板上方做手势，接听电话或处理导航提示，无需操作触屏，也无需改装充电器或手机。{% cite wang2026magharp %} 论文于 2026 年 9 月发表。
 
 {% include figure.liquid loading="eager" path="assets/img/projects/magharp_teaser.png" alt="MagHarp 车载手势交互示意图" class="img-fluid rounded z-depth-1" zoomable=true %}
 
@@ -38,6 +48,4 @@ Qi 无线充电产生的近场信号会被上方移动的手扰动。在座椅�
 
 ### 我的贡献
 
-第一作者。设计导电布座椅原型，搭建信号处理和手势识别流程，并完成实验。
-
-[下载论文 PDF]({{ '/assets/pdf/MagHarp_IMWUT2026.pdf' | relative_url }})
+第一作者。设计导电布座椅原型，搭建信号处理和手势识别流程，并完成实验。在上海举行的 UbiComp / ISWC 2026 上作了该论文的口头报告。

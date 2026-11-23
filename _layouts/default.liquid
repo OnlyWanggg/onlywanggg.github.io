@@ -1,13 +1,7 @@
 <!doctype html>
 {%- comment -%}
-  al_rtl owns the language and direction attributes when it is installed, because
-  `dir` has to sit on <html> for the browser's bidi handling, CSS logical
-  properties and Tailwind's rtl: variant to apply to the whole document.
-
-  Captured into a variable rather than wrapping the <html> tag in a conditional:
-  a conditional there stops the tag being a single static element, and Prettier
-  then re-indents the entire document body. The guard keeps this parse-safe —
-  without the plugin the tag does not exist and Liquid fails on every page.
+  "Signal" shell. Keeps al-folio's head (metadata, CSS, theme.js) and scripts,
+  and replaces the visible chrome: header, main area, footer and the demo player.
 {%- endcomment -%}
 {%- capture html_attributes -%}
   {%- if site.plugins contains 'al_rtl' -%}
@@ -36,59 +30,64 @@
       <link rel="alternate" hreflang="zh-CN" href="{{ chinese_url | absolute_url }}">
       <link rel="alternate" hreflang="x-default" href="{{ english_url | absolute_url }}">
     {% endif %}
-    <link rel="stylesheet" href="{{ '/assets/css/languages.css' | relative_url | bust_file_cache }}">
+    <link rel="preload" href="{{ '/assets/tech/fonts/space-grotesk-latin-wght.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/assets/tech/fonts/jetbrains-mono-latin-wght.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ '/assets/tech/tech.css' | relative_url | bust_file_cache }}">
+    <script>
+      // Dark is the default look; the header button switches between dark and light only.
+      (function () {
+        if (typeof applyTheme !== "function") return;
+        determineThemeSetting = function () {
+          var saved = localStorage.getItem("theme");
+          return saved === "light" || saved === "dark" ? saved : "dark";
+        };
+        toggleThemeSetting = function () {
+          setThemeSetting(determineComputedTheme() === "dark" ? "light" : "dark");
+        };
+        document.documentElement.setAttribute("data-theme-setting", determineThemeSetting());
+        applyTheme();
+      })();
+    </script>
   </head>
 
   <!-- Body -->
-  <body class="{% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
-    <!-- Header -->
+  <body class="tech{% if page.layout == 'about' %} is-home{% endif %}">
+    <a class="skip-link" href="#main">{% if is_chinese %}跳到正文{% else %}Skip to content{% endif %}</a>
     {% include header.liquid %}
 
-    <!-- Content -->
-    <div class="container mt-5" role="main">
+    <main id="main" class="tmain" role="main">
       {% if page.toc and page.toc.sidebar %}
         {% assign toc_collapse = page.toc.collapse | default: 'expanded' %}
         {% assign toc_collapse_depth = page.toc.collapse_depth | default: '' %}
-        {% if page.toc.sidebar == 'right' %}
-          <div class="row">
-            <!-- main content area -->
-            <div class="col-sm-9">{{ content }}</div>
-            <!-- sidebar, which will move to the top on a small screen -->
-            <div class="col-sm-3">
-              <nav
-                id="toc-sidebar"
-                class="sticky-top toc toc-sidebar"
-                aria-label="{% if is_chinese %}目录{% else %}Table of contents{% endif %}"
-                data-toc-collapse="{{ toc_collapse }}"
-                data-toc-collapse-depth="{{ toc_collapse_depth }}"
-              ></nav>
-            </div>
-          </div>
-        {% else %}
-          <div class="row">
-            <!-- sidebar, which will move to the top on a small screen -->
-            <div class="col-sm-3">
-              <nav
-                id="toc-sidebar"
-                class="sticky-top toc toc-sidebar"
-                aria-label="{% if is_chinese %}目录{% else %}Table of contents{% endif %}"
-                data-toc-collapse="{{ toc_collapse }}"
-                data-toc-collapse-depth="{{ toc_collapse_depth }}"
-              ></nav>
-            </div>
-            <!-- main content area -->
-            <div class="col-sm-9">{{ content }}</div>
-          </div>
-        {% endif %}
+        {% capture toc_nav %}
+          <nav
+            id="toc-sidebar"
+            class="toc toc-sidebar"
+            aria-label="{% if is_chinese %}目录{% else %}Table of contents{% endif %}"
+            data-toc-collapse="{{ toc_collapse }}"
+            data-toc-collapse-depth="{{ toc_collapse_depth }}"
+          ></nav>
+        {% endcapture %}
+        {% include page-band.liquid %}
+        <div class="wrap with-toc{% if page.toc.sidebar == 'right' %} toc-right{% endif %}">
+          {% if page.toc.sidebar == 'right' %}
+            <div class="toc-main">{{ content }}</div>
+            <aside>{{ toc_nav }}</aside>
+          {% else %}
+            <aside>{{ toc_nav }}</aside>
+            <div class="toc-main">{{ content }}</div>
+          {% endif %}
+        </div>
       {% else %}
         {{ content }}
       {% endif %}
-    </div>
+    </main>
 
-    <!-- Footer -->
     {% include footer.liquid %}
+    {% include demo-dialog.liquid %}
 
     <!-- JavaScripts -->
     {% include scripts.liquid %}
+    <script defer src="{{ '/assets/tech/tech.js' | relative_url | bust_file_cache }}"></script>
   </body>
 </html>

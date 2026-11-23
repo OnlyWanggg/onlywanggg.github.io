@@ -1,28 +1,152 @@
 ---
 layout: default
 ---
+{% comment %}
+  Home page. Text lives in _data/home.yml (both languages) and in the page front
+  matter (subtitle, summary); papers come from _bibliography/; news from _news/.
+{% endcomment %}
 {% include page-languages.liquid %}
-<article class="home-profile">
-  <header class="home-intro">
-    <div>
-      <h1>{% if is_chinese %}王唯逸{% else %}Weiyi Wang{% endif %}</h1>
-      <p class="home-subtitle">{{ page.subtitle }}</p>
+{% assign L = 'en' %}
+{% assign P = '' %}
+{% if is_chinese %}
+  {% assign L = 'zh' %}
+  {% assign P = '/zh' %}
+{% endif %}
+{% assign H = site.data.home %}
+{% assign S = H.sections %}
+{% assign scholar_url = site.data.socials.scholar_userid | prepend: 'https://scholar.google.com/citations?user=' %}
+{% assign scholar_text = scholar_url | remove_first: 'https://' %}
+{% assign portrait_path = page.profile_image | prepend: 'assets/img/' %}
+{% if is_chinese %}{% assign portrait_alt = '王唯逸' %}{% else %}{% assign portrait_alt = 'Weiyi Wang' %}{% endif %}
+
+<section class="hero" aria-labelledby="hero-name">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-head">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span>{{ page.subtitle }}</span></p>
+        <h1 class="hero-name" id="hero-name">
+          {% if is_chinese %}
+            王唯逸<span class="hero-alt" lang="en">Weiyi Wang</span>
+          {% else %}
+            Weiyi Wang<span class="hero-alt" lang="zh-CN">王唯逸</span>
+          {% endif %}
+        </h1>
+      </div>
+      <div class="hero-photo">
+        <div class="frame">
+          {% include figure.liquid loading="eager" path=portrait_path class="portrait" sizes="(min-width: 900px) 250px, (min-width: 641px) 180px, 104px" alt=portrait_alt cache_bust=true %}
+        </div>
+        <p class="frame-cap">{{ H.labels.photo[L] }}</p>
+      </div>
+      <div class="hero-rest">
+        <p class="hero-tagline">{{ H.hero.tagline[L] }}</p>
+        <p class="hero-summary">{{ page.summary }}</p>
+        <ul class="chip-row" aria-label="{{ H.labels.interests[L] }}">
+          {% for t in H.hero.interests %}<li class="chip">{{ t[L] }}</li>{% endfor %}
+        </ul>
+        <dl class="readout">
+          <div>
+            <dt>{{ H.labels.email[L] }}</dt>
+            <dd><a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a></dd>
+          </div>
+          <div>
+            <dt>Scholar</dt>
+            <dd><a href="{{ scholar_url }}">{{ scholar_text }}</a></dd>
+          </div>
+        </dl>
+      </div>
     </div>
-    <div class="home-bio">
-      <p class="home-summary">{{ page.summary }}</p>
-      {% assign scholar_url = site.data.socials.scholar_userid | prepend: 'https://scholar.google.com/citations?user=' %}
-      <ul class="home-contact">
-        <li><a href="mailto:{{ site.data.socials.email | escape }}">{{ site.data.socials.email | escape }}</a></li>
-        <li><a href="{{ scholar_url | escape }}">{{ scholar_url | escape }}</a></li>
-      </ul>
+
+    <div class="trace" aria-hidden="true">
+      <svg width="160" height="24" viewBox="0 0 160 24" fill="none" focusable="false">
+        <path d="M0 12H34L38 7L43 19L48 3L53 21L58 7L62 16L66 10L70 12H160" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      </svg>
     </div>
-    <div class="home-portrait">
-      {% assign portrait_path = page.profile_image | prepend: 'assets/img/' %}
-      {% if is_chinese %}{% assign portrait_alt = '王唯逸' %}{% else %}{% assign portrait_alt = 'Weiyi Wang' %}{% endif %}
-      {% include figure.liquid loading="eager" path=portrait_path class="img-fluid rounded" sizes="(min-width: 576px) 170px, 86px" alt=portrait_alt cache_bust=true %}
-    </div>
-  </header>
-  <div class="home-details">
-    {{ content }}
+    <ul class="stats" aria-label="{{ H.labels.facts[L] }}">
+      {% for s in H.stats %}
+        <li class="stat">
+          <span class="stat-value">{{ s.value }}</span>
+          <span class="stat-label">{{ s.label[L] }}</span>
+          <span class="stat-note">{{ s.note[L] }}</span>
+        </li>
+      {% endfor %}
+    </ul>
   </div>
-</article>
+</section>
+
+<section class="section" aria-labelledby="sec-publications">
+  <div class="wrap">
+    {% assign more_url = P | append: '/publications/' %}
+    {% assign more_label = H.labels.more[L] %}
+    {% assign sec_title = S.pubs.title[L] %}
+    {% assign sec_sub = S.pubs.sub[L] %}
+    {% include section-head.liquid num="01" id="sec-publications" title=sec_title sub=sec_sub more_url=more_url more_label=more_label %}
+    <div class="publications">
+      {% bibliography --group_by none --query @*[selected=true]* %}
+    </div>
+    <h3 class="sub-head">{{ S.preprints[L] }}</h3>
+    <div class="publications">
+      {% bibliography --file preprints --group_by none %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sec-demos">
+  <div class="wrap">
+    {% assign more_url = P | append: '/projects/' %}
+    {% assign sec_title = S.demos.title[L] %}
+    {% assign sec_sub = S.demos.sub[L] %}
+    {% include section-head.liquid num="02" id="sec-demos" title=sec_title sub=sec_sub more_url=more_url more_label=more_label %}
+    {% assign play_label = H.labels.play[L] %}
+    {% assign project_label = H.labels.project[L] %}
+    <div class="demo-grid">
+      {% for d in H.demos %}
+        {% include demo-card.liquid demo=d lang=L prefix=P play_label=play_label more_label=project_label %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sec-path">
+  <div class="wrap">
+    {% assign more_url = P | append: '/cv/' %}
+    {% capture cv_label %}{% if is_chinese %}完整简历 →{% else %}Full CV →{% endif %}{% endcapture %}
+    {% assign sec_title = S.path.title[L] %}
+    {% include section-head.liquid num="03" id="sec-path" title=sec_title more_url=more_url more_label=cv_label %}
+    <div class="split">
+      <div>
+        <h3 class="sub-head">{{ S.education[L] }}</h3>
+        <ol class="timeline">
+          {% for e in H.education %}
+            <li class="tl-item">
+              <p class="tl-period">{{ e.period }}</p>
+              <p class="tl-org">{{ e.org[L] }}</p>
+              <p class="tl-role">{{ e.role[L] }}</p>
+              {% if e.detail %}<p class="tl-detail">{{ e.detail[L] }}</p>{% endif %}
+            </li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div>
+        <h3 class="sub-head">{{ S.honors[L] }}</h3>
+        <ul class="honor-list">
+          {% for h in H.honors %}
+            <li><span class="honor-name">{{ h.name[L] }}</span><span class="honor-year">{{ h.year }}</span></li>
+          {% endfor %}
+        </ul>
+        <p class="lead-note"><span class="mono">{{ H.leadership.label[L] }}</span>{{ H.leadership.text[L] }}</p>
+        {% capture awards_label %}{% if is_chinese %}全部获奖 →{% else %}All awards →{% endif %}{% endcapture %}
+        <p class="lead-note"><a class="link-arrow" href="{{ P | append: '/awards/' | relative_url }}">{{ awards_label }}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sec-news">
+  <div class="wrap">
+    {% assign more_url = P | append: '/news/' %}
+    {% assign sec_title = S.news.title[L] %}
+    {% include section-head.liquid num="04" id="sec-news" title=sec_title more_url=more_url more_label=more_label %}
+    {% include news.liquid limit=4 compact=true %}
+  </div>
+</section>

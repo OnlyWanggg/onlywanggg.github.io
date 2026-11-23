@@ -1,0 +1,15 @@
+{% comment %}
+  Inline video with caption and a direct MP4 link.
+  Params: src, poster, label (accessible name), caption, duration, portrait (true for 9:16 videos), id.
+{% endcomment %}
+{% assign video_link = 'Open MP4' %}
+{% if page.lang == 'zh-CN' %}{% assign video_link = '打开 MP4' %}{% endif %}
+<figure class="video-figure{% if include.portrait %} is-portrait{% endif %}"{% if include.id %} id="{{ include.id }}"{% endif %}>
+  <video controls playsinline preload="none"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %} aria-label="{{ include.label | escape }}">
+    <source src="{{ include.src | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>
+    {% if include.duration %}<span class="mono">{{ include.duration }}</span>{% endif %}{{ include.caption }} ·
+    <a href="{{ include.src | relative_url }}">{{ video_link }}</a>
+  </figcaption>
+</figure>

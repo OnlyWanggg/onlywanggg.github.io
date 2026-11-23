@@ -1,0 +1,25 @@
+{% comment %} Project card. Param: project (a project document or a Chinese project page). {% endcomment %}
+{% assign p = include.project %}
+<article class="project-card">
+  <a class="project-media{% if p.img_fit == 'cover' %} is-photo{% endif %}" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ p.img | relative_url }}" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="project-body">
+    {% if p.badges %}
+      <ul class="chip-row">
+        {% for b in p.badges limit: 3 %}
+          <li class="chip{% if b.tone == 'accent' %} chip-accent{% elsif b.tone == 'warm' %} chip-warm{% elsif b.tone == 'venue' %} chip-venue{% endif %}">{{ b.label }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    <h2 class="project-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+    <p class="project-desc">{{ p.description }}</p>
+    {% if p.metrics %}
+      <dl class="metric-row">
+        {% for m in p.metrics limit: 3 %}
+          <div><dt>{{ m.label }}</dt><dd>{{ m.value }}</dd></div>
+        {% endfor %}
+      </dl>
+    {% endif %}
+  </div>
+</article>

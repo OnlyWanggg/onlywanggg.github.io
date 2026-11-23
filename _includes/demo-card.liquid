@@ -1,0 +1,30 @@
+{% comment %}
+  Video card. Params: demo (item of _data/home.yml demos), lang (en|zh),
+  prefix ('' or '/zh'), play_label, more_label.
+  The card links to the MP4 itself, so it still works without JavaScript.
+{% endcomment %}
+{% assign d = include.demo %}
+{% assign L = include.lang %}
+{% assign demo_link = d.link | prepend: include.prefix | relative_url %}
+<article class="demo-card">
+  <a
+    class="demo-media"
+    href="{{ d.video | relative_url }}"
+    data-video="{{ d.video | relative_url }}"
+    data-title="{{ d.title[L] | escape }}"
+    data-desc="{{ d.desc[L] | escape }}"
+    data-link="{{ demo_link }}"
+    data-orientation="{{ d.orientation | default: 'landscape' }}"
+    aria-label="{{ include.play_label }}: {{ d.title[L] | escape }}"
+  >
+    <img src="{{ d.poster | relative_url }}" alt="" loading="lazy" decoding="async">
+    <span class="demo-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+    <span class="demo-dur" aria-hidden="true">{{ d.duration }}</span>
+  </a>
+  <div class="demo-body">
+    <p class="demo-tag">{{ d.tag[L] }}</p>
+    <h3 class="demo-title">{{ d.title[L] }}</h3>
+    <p class="demo-desc">{{ d.desc[L] }}</p>
+    <a class="link-arrow" href="{{ demo_link }}">{{ include.more_label }}</a>
+  </div>
+</article>

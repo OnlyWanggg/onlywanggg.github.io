@@ -1,10 +1,21 @@
 ---
-layout: page
+layout: project
 title: Lab-Instrument Management
 description: Surface-mounted sensors and real-time classification on Jetson for shared laboratory instruments.
 img: assets/img/projects/labmonitor-sensors.jpg
+img_fit: cover
 importance: 3
 permalink: /projects/labmonitor/
+badges:
+  - { label: "Deployed", tone: accent }
+  - { label: "Feb–Aug 2026" }
+  - { label: "Jetson · TensorRT · Home Assistant" }
+metrics:
+  - { value: "4", label: "working states" }
+  - { value: "0.885", label: "state-recognition F1" }
+  - { value: "≈5%", label: "speed error (of full speed)" }
+actions:
+  - { label: "Watch demos", url: "#demo", icon: "fa-solid fa-play", primary: true }
 ---
 
 **February–August 2026** · Deployed at the School of Life Sciences, Shanghai Jiao Tong University.
@@ -19,9 +30,13 @@ Shared instruments such as high-speed refrigerated centrifuges often lack a remo
 2. **Jetson edge computer.** It receives the sensor streams and runs the recognition model locally with TensorRT, producing a state classification and speed estimate.
 3. **Home Assistant dashboard.** It shows live instrument status and supports alerts and reservations.
 
-## Demo {#demo}
+## Demos {#demo}
 
-{% include labmonitor-video.liquid %}
+The work is part of the lab’s **SJTU Smart Equipment Manager**, a custom sensor network for managing more than 1,000 large scientific instruments at SJTU. The first video gives a system overview; the second shows the centrifuge monitoring that I worked on.
+
+{% include video-figure.liquid src="/assets/video/smart-equipment-demo.mp4" poster="/assets/img/demos/smart-equipment-demo.jpg" duration="1:23" label="SJTU Smart Equipment Manager overview video" caption="System overview: SJTU Smart Equipment Manager." id="demo-overview" %}
+
+{% include video-figure.liquid src="/assets/video/labmonitor-demo.mp4" poster="/assets/img/projects/labmonitor-demo-poster.jpg" duration="4:15" label="Centrifuge monitoring demo" caption="Centrifuge monitoring: working state and rotor speed in real time." id="demo-centrifuge" %}
 
 ## Results and my role
 

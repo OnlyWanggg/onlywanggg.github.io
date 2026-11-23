@@ -1,21 +1,20 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
-description: Peer-reviewed publications in reverse chronological order. Select a title for the project overview.
+title: Publications
+description: Peer-reviewed papers and preprints, newest first. Select a title for the project page.
 nav: true
 nav_zh: 论文
 nav_order: 2
+wide: true
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature (enable with bib_search: true in _config.yml) -->
-
-{% include bib_search.liquid %}
-
+<h2 class="sub-head">Peer-reviewed</h2>
 <div class="publications">
+{% bibliography --group_by none %}
+</div>
 
-{% bibliography %}
-
+<h2 class="sub-head">Preprints</h2>
+<div class="publications">
+{% bibliography --file preprints --group_by none %}
 </div>

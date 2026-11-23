@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{% comment %}
+  Local override of al_folio_core's page layout: "Signal" page header + content column.
+  Pages with a ToC sidebar get their header from default.liquid (full width above the ToC grid).
+{% endcomment %}
+{% include page-languages.liquid %}
+{% if page._styles %}
+  <style type="text/css">
+    {{ page._styles }}
+  </style>
+{% endif %}
+{% capture refs %}
+  {% if page.related_publications %}
+    <section class="refs">
+      <h2 class="sub-head">{% if is_chinese %}相关论文{% else %}Publication{% endif %}</h2>
+      <div class="publications">
+        {% bibliography --cited_in_order --group_by none %}
+      </div>
+    </section>
+  {% endif %}
+{% endcapture %}
+{% if page.toc and page.toc.sidebar %}
+  <div class="prose">{{ content }}</div>
+  {{ refs }}
+{% else %}
+  <article class="tpage">
+    {% include page-band.liquid %}
+    <div class="wrap page-body">
+      <div class="{% if page.wide %}page-wide{% else %}prose{% endif %}">
+        {{ content }}
+      </div>
+      {{ refs }}
+    </div>
+  </article>
+{% endif %}

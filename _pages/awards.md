@@ -1,6 +1,7 @@
 ---
 layout: page
-title: awards
+title: Awards
+description: Scholarships, competition awards and academic honors.
 permalink: /awards/
 nav: true
 nav_zh: 获奖

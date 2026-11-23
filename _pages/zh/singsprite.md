@@ -1,21 +1,36 @@
 ---
-layout: page
+layout: project
 lang: zh-CN
 title: SingSprite
 permalink: /zh/projects/singsprite/
-description: 利用电源声学特征辅助盲人识别家电及其工作状态。ACM/IEEE SenSys 2026。
+description: 利用电源声学特征，辅助盲人识别家电及其工作状态。
 img: assets/img/projects/singsprite_teaser.png
 project_card: true
 importance: 2
+related_publications: true
+badges:
+  - { label: "SenSys 2026", tone: venue }
+  - { label: "CCF B 类", tone: accent }
+  - { label: "学生第一作者" }
+  - { label: "口头报告 · SenSys 2026", tone: warm }
+metrics:
+  - { value: "0.95", label: "100 台家电的 F1" }
+  - { value: "0.92", label: "8 类移动设备的 F1" }
+  - { value: "16", label: "名盲人参与者" }
+  - { value: "1.5 秒", label: "平均单次交互用时" }
+actions:
+  - { label: "观看演示", url: "#demo", icon: "fa-solid fa-play", primary: true }
+  - { label: "论文 PDF", url: /assets/pdf/SingSprite_SenSys2026.pdf, icon: "fa-solid fa-file-pdf" }
+  - { label: "ACM 论文原文", url: "https://doi.org/10.1145/3774906.3800505", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
-**ACM/IEEE SenSys（CCF B 类）** · 学生第一作者 · 2026 年 5 月
-
-<a class="btn btn-sm project-paper-link" href="https://doi.org/10.1145/3774906.3800505">ACM 论文原文</a>
-
-触屏家电缺少触觉反馈，盲人用户往往难以判断设备是否开启或正在执行哪个程序。**SingSprite** 让手机和智能手表从电源模块发出的高频声中识别附近家电及其状态，并通过语音和振动反馈。{% cite yang2026singsprite %}
+触屏家电缺少触觉反馈，盲人用户往往难以判断设备是否开启或正在执行哪个程序。**SingSprite** 让手机和智能手表从电源模块发出的高频声中识别附近家电及其状态，并通过语音和振动反馈。{% cite yang2026singsprite %} 论文于 2026 年 5 月发表。
 
 {% include figure.liquid loading="eager" path="assets/img/projects/singsprite_teaser.png" alt="SingSprite 辅助家电交互示意图" class="img-fluid rounded z-depth-1" zoomable=true %}
+
+## 演示视频 {#demo}
+
+{% include video-figure.liquid src="/assets/video/singsprite-demo.mp4" poster="/assets/img/demos/singsprite-demo.jpg" portrait=true duration="2:03" label="SingSprite 演示视频" caption="SingSprite 演示：通过电源声音识别家电及其工作状态。" %}
 
 ### 为什么做
 
@@ -50,6 +65,4 @@ importance: 2
 
 ### 我的贡献
 
-协助实现系统，并参与实验数据的采集与分析。论文署名为学生第一作者。
-
-[下载论文 PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})
+协助实现系统，并参与实验数据的采集与分析。论文署名为学生第一作者，并在法国圣马洛举行的 SenSys 2026 上作了口头报告。

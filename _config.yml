@@ -15,7 +15,7 @@ footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: Weiyi Wang, 王唯逸, Shanghai Jiao Tong University, ubiquitous computing, mobile sensing, multimodal sensing, wireless sensing, edge AI, human-computer interaction, IoT, accessibility
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: 📡 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://onlywanggg.github.io
@@ -379,6 +379,14 @@ enable_publication_badges:
 filtered_bibtex_keywords:
   [
     abbr,
+    demo,
+    demo_orientation,
+    preprint,
+    system,
+    talk_en,
+    talk_zh,
+    tldr_en,
+    tldr_zh,
     author_role_en,
     author_role_zh,
     ccf,

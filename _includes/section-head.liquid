@@ -1,0 +1,8 @@
+<div class="sec-head">
+  <span class="sec-num" aria-hidden="true">{{ include.num }}</span>
+  <h2 class="sec-title" id="{{ include.id }}">{{ include.title }}</h2>
+  {% if include.more_url %}
+    <a class="sec-more link-arrow" href="{{ include.more_url | relative_url }}">{{ include.more_label }}</a>
+  {% endif %}
+</div>
+{% if include.sub %}<p class="sec-sub">{{ include.sub }}</p>{% endif %}

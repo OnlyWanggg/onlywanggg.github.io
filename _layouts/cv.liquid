@@ -1,5 +1,11 @@
 ---
 layout: default
 ---
-{% include cv-downloads.liquid %}
-{% al_folio_cv_render %}
+{% comment %}
+  English CV page: al_folio_cv renders _data/cv.yml. The page title comes from the
+  shared header band (default.liquid), so the plugin's own header is hidden in CSS.
+{% endcomment %}
+<div class="cv-page">
+  {% include cv-downloads.liquid %}
+  {% al_folio_cv_render %}
+</div>

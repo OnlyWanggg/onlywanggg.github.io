@@ -1,0 +1,12 @@
+{% comment %} Page header band: shell-style path, title, description. Params (optional): title, description. {% endcomment %}
+{% include page-languages.liquid %}
+{% assign crumb = english_url | remove: 'index.html' | remove: '.html' %}
+{% assign band_title = include.title | default: page.title %}
+{% assign band_desc = include.description | default: page.description %}
+<header class="page-band">
+  <div class="wrap page-head">
+    <p class="crumbs"><span class="prompt">~</span>{{ crumb }}</p>
+    <h1 class="page-title">{{ band_title }}</h1>
+    {% if band_desc %}<p class="page-desc">{{ band_desc }}</p>{% endif %}
+  </div>
+</header>

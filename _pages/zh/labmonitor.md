@@ -1,12 +1,23 @@
 ---
-layout: page
+layout: project
 lang: zh-CN
 title: 实验室大型设备管理
 permalink: /zh/projects/labmonitor/
 description: 使用贴附式多传感器采集信号，由 Jetson 在边缘端实时识别共享仪器的运行状态。
 img: assets/img/projects/labmonitor-sensors.jpg
+img_fit: cover
 project_card: true
 importance: 3
+badges:
+  - { label: "已部署", tone: accent }
+  - { label: "2026.02–2026.08" }
+  - { label: "Jetson · TensorRT · Home Assistant" }
+metrics:
+  - { value: "4", label: "种工作状态" }
+  - { value: "0.885", label: "状态识别 F1" }
+  - { value: "≈5%", label: "转速误差（占满转速）" }
+actions:
+  - { label: "观看演示", url: "#demo", icon: "fa-solid fa-play", primary: true }
 ---
 
 **2026 年 2–8 月** · 已在上海交通大学生命科学技术学院部署。
@@ -23,7 +34,11 @@ importance: 3
 
 ## 演示视频 {#demo}
 
-{% include labmonitor-video.liquid %}
+该工作是实验室「上海交大大型仪器智能管理」项目的一部分：该项目为上海交大 1000 余台大型科研仪器定制传感网络。第一个视频是系统概览，第二个视频展示我参与的离心机运行监测。
+
+{% include video-figure.liquid src="/assets/video/smart-equipment-demo.mp4" poster="/assets/img/demos/smart-equipment-demo.jpg" duration="1:23" label="上海交大大型仪器智能管理系统概览" caption="系统概览：上海交大大型仪器智能管理。" id="demo-overview" %}
+
+{% include video-figure.liquid src="/assets/video/labmonitor-demo.mp4" poster="/assets/img/projects/labmonitor-demo-poster.jpg" duration="4:15" label="离心机运行监测演示" caption="离心机运行监测：实时识别工作状态并估计转速。" id="demo-centrifuge" %}
 
 ## 实验结果与我的贡献
 

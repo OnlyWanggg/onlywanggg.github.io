@@ -1,0 +1,119 @@
+# Home page content (both languages). Rendered by _layouts/about.liquid.
+# The subtitle (eyebrow) and the summary paragraph stay in the front matter of
+# _pages/about.md and _pages/zh/about.md. Papers come from _bibliography/.
+
+labels:
+  interests: { en: Research interests, zh: 研究方向 }
+  email: { en: Email, zh: 邮箱 }
+  facts: { en: Key facts, zh: 要点 }
+  play: { en: Play demo, zh: 播放演示 }
+  project: { en: "Project page →", zh: "项目详情 →" }
+  more: { en: "View all →", zh: "查看全部 →" }
+  photo: { en: SJTU · CS, zh: 上海交大 · 计算机学院 }
+
+hero:
+  tagline:
+    en: Turning the signals that everyday devices already emit into sensing and interaction.
+    zh: 从设备本身已有的物理信号出发，构建感知与交互系统。
+  interests:
+    - { en: Electromagnetic sensing, zh: 电磁感知 }
+    - { en: Acoustic sensing, zh: 声学感知 }
+    - { en: Edge AI, zh: 边缘智能 }
+    - { en: Ubiquitous computing & HCI, zh: 普适计算与人机交互 }
+
+stats:
+  - value: "2"
+    label: { en: Peer-reviewed papers, zh: 篇同行评审论文 }
+    note: { en: IMWUT (CCF-A) · SenSys (CCF-B), zh: IMWUT（CCF A）· SenSys（CCF B） }
+  - value: "2"
+    label: { en: Oral talks, zh: 次会议口头报告 }
+    note: { en: UbiComp/ISWC 2026 · SenSys 2026, zh: UbiComp/ISWC 2026 · SenSys 2026 }
+  - value: "1"
+    label: { en: Deployed system, zh: 套系统落地部署 }
+    note: { en: SJTU School of Life Sciences, zh: 上海交大生命科学技术学院 }
+  - value: "2×"
+    label: { en: National Scholarship, zh: 国家奖学金 }
+    note: { en: 2022–23 · 2025–26, zh: 本科 2022–23 · 硕士 2025–26 }
+
+sections:
+  pubs:
+    title: { en: Publications, zh: 论文 }
+    sub:
+      en: Peer-reviewed papers first, then preprints. Titles open the project pages.
+      zh: 先列同行评审论文，再列预印本。点击标题进入项目页。
+  preprints: { en: Preprints, zh: 预印本 }
+  demos:
+    title: { en: Demos & Systems, zh: 演示与系统 }
+    sub:
+      en: Click a card to play the video.
+      zh: 点击卡片即可播放演示视频。
+  path:
+    title: { en: Education & Honors, zh: 教育与荣誉 }
+  education: { en: Education & experience, zh: 教育与实习 }
+  honors: { en: Selected honors, zh: 主要荣誉 }
+  news:
+    title: { en: News, zh: 动态 }
+
+# Video cards. Paths are site-relative; `link` gets the /zh prefix on Chinese pages.
+demos:
+  - video: /assets/video/singsprite-demo.mp4
+    poster: /assets/img/demos/singsprite-demo.jpg
+    orientation: portrait
+    duration: "2:03"
+    tag: { en: SenSys 2026 · paper demo, zh: SenSys 2026 · 论文演示 }
+    title: { en: SingSprite, zh: SingSprite }
+    desc:
+      en: Identifies home appliances and their working states from the hum of their power supplies, so blind users can operate them without touch.
+      zh: 通过开关电源发出的“嗡鸣”识别家电及其工作状态，帮助盲人免触控使用家电。
+    link: /projects/singsprite/#demo
+  - video: /assets/video/smart-equipment-demo.mp4
+    poster: /assets/img/demos/smart-equipment-demo.jpg
+    duration: "1:23"
+    tag: { en: Lab system · SJTU, zh: 实验室系统 · 上海交大 }
+    title: { en: SJTU Smart Equipment Manager, zh: 上海交大大型仪器智能管理 }
+    desc:
+      en: A custom sensor network for managing 1,000+ large scientific instruments at SJTU. My part covers the recognition algorithms and the Home Assistant dashboard.
+      zh: 为上海交大 1000 余台大型科研仪器定制的传感网络。我负责识别算法与 Home Assistant 面板。
+    link: /projects/labmonitor/#demo
+  - video: /assets/video/labmonitor-demo.mp4
+    poster: /assets/img/projects/labmonitor-demo-poster.jpg
+    duration: "4:15"
+    tag: { en: Deployed · 2026, zh: 已部署 · 2026 }
+    title: { en: Centrifuge state & speed monitoring, zh: 离心机运行状态与转速监测 }
+    desc:
+      en: Surface-mounted acoustic and magnetic sensing with real-time inference on Jetson, deployed at SJTU's School of Life Sciences.
+      zh: 贴附式声学与磁场传感，Jetson 实时推理，已在上海交大生命科学技术学院部署。
+    link: /projects/labmonitor/#demo-centrifuge
+
+education:
+  - period: 2026.09 – now
+    org: { en: Baosight Software (China Baowu), zh: 上海宝信软件股份有限公司（中国宝武） }
+    role: { en: Intern, zh: 实习 }
+  - period: 2025.09 – now
+    org: { en: Shanghai Jiao Tong University, zh: 上海交通大学 }
+    role: { en: "M.Eng. in Electronic Information, School of Computer Science", zh: 计算机学院 · 电子信息硕士 }
+    detail: { en: Recommendation-based admission · GPA 3.82/4.00, zh: 保研入学 · GPA 3.82/4.00 }
+  - period: 2021.09 – 2025.06
+    org: { en: Dalian University of Technology, zh: 大连理工大学 }
+    role: { en: B.Eng. in Computer Science and Technology, zh: 计算机科学与技术 · 本科 }
+    detail: { en: Rank 5/143 (top 3.5%) · Weighted average 90.89/100, zh: 专业排名 5/143（前 3.5%）· 加权均分 90.89/100 }
+
+honors:
+  - name: { en: National Scholarship (undergraduate and graduate), zh: 国家奖学金（本科、硕士各一次） }
+    year: 2022–23 · 2025–26
+  - name: { en: "First Prize, National College Students’ Mathematics Competition", zh: 第十四届全国大学生数学竞赛一等奖 }
+    year: "2023"
+  - name: { en: "Honorable Mention, Mathematical Contest in Modeling (MCM/ICM)", zh: 美国大学生数学建模竞赛 H 奖 }
+    year: "2024"
+  - name: { en: "Ningbo Future Star Excellent Engineer Scholarship, SJTU", zh: 上海交通大学宁波未来之星卓越工程师奖学金 }
+    year: "2026"
+  - name: { en: BYD Scholarship, zh: 比亚迪企业奖学金 }
+    year: "2024"
+  - name: { en: Outstanding Graduate of Liaoning Province, zh: 辽宁省优秀毕业生 }
+    year: "2025"
+
+leadership:
+  label: { en: Leadership, zh: 学生工作 }
+  text:
+    en: Class monitor at SJTU and DUT; vice minister of DUT’s Student Self-Management Committee and peer mentor for first-year students.
+    zh: 在上海交大和大连理工担任班长；曾任大连理工大学校自我管理委员会副部长、新生班班导生。

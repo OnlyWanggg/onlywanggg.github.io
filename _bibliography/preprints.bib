@@ -1,0 +1,42 @@
+---
+---
+% arXiv preprints (listed separately from peer-reviewed papers).
+% Same extra fields as papers.bib; `preprint = {true}` selects the compact card.
+
+@article{gan2026clawguard,
+  abbr           = {arXiv},
+  preprint       = {true},
+  system         = {ClawGuard},
+  author_role_en = {Co-author},
+  author_role_zh = {参与作者},
+  tldr_en        = {Audits LLM-agent workflows out of band from the electromagnetic emanations of the host, captured by external software-defined radios: AUC of 0.9945 on a 7.82 TB RF corpus.},
+  tldr_zh        = {用外置软件无线电采集主机的电磁泄漏信号，在带外审计大模型智能体的工作流：在 7.82 TB 射频数据上 AUC 为 0.9945。},
+  bibtex_show    = {true},
+  title          = {ClawGuard: Out-of-Band Detection of LLM Agent Workflow Hijacking via EM Side Channel},
+  author         = {Gan, Leo Linqian and Wu, Jeffery and Ge, Longyuan and Yang, Lanqing and Song, Yonghao and Zhang, Jingkai and Jin, Haojia and Wang, Weiyi and Xue, Guangtao},
+  journal        = {arXiv preprint arXiv:2605.06205},
+  year           = {2026},
+  month          = {May},
+  arxiv          = {2605.06205},
+  preview        = {clawguard.jpg},
+  abstract       = {Autonomous LLM agents face a critical security risk known as workflow hijacking, where attackers subtly alter tool and skill invocations. Existing defenses rely on host-internal telemetry (such as audit logs), which can be forged if the host OS is compromised. To solve this, we introduce ClawGuard, a passive, out-of-band monitor that audits LLM-agent workflows using electromagnetic (EM) emanations. Because distinct agent skills create unique hardware usage patterns (computation, DRAM, network blocking), they emit measurable, macroscopic EM envelopes. External software-defined radios (SDRs) capture these physical signals. Using a drift-aware pipeline with 320-dimensional features, ClawGuard converts RF streams into physical evidence. Evaluated on a 7.82TB RF corpus, ClawGuard achieved an AUC of 0.9945, detecting attacks with a 100\% true-positive rate and a 1.16\% false-positive rate. This proves passive EM sensing is a practical, forge-resistant physical check against compromised host software.}
+}
+
+@article{wang2025wireless,
+  abbr           = {arXiv},
+  preprint       = {true},
+  system         = {EMGesture},
+  author_role_en = {First author},
+  author_role_zh = {第一作者},
+  tldr_en        = {Recognizes contactless gestures from the electromagnetic signals of Qi wireless chargers: over 97\% accuracy in experiments with 30 participants, 10 mobile devices and 5 chargers.},
+  tldr_zh        = {利用 Qi 无线充电器的电磁信号识别非接触手势：在 30 名参与者、10 款移动设备和 5 款充电器的实验中准确率超过 97\%。},
+  bibtex_show    = {true},
+  title          = {The Wireless Charger as a Gesture Sensor: A Novel Approach to Ubiquitous Interaction},
+  author         = {Wang, Weiyi and Yang, Lanqing and Gan, Linqian and Xue, Guangtao},
+  journal        = {arXiv preprint arXiv:2511.16989},
+  year           = {2025},
+  month          = {November},
+  arxiv          = {2511.16989},
+  preview        = {charger.jpg},
+  abstract       = {Advancements in information technology have increased demand for natural human-computer interaction in areas such as gaming, smart homes, and vehicles. However, conventional approaches like physical buttons or cameras are often limited by contact requirements, privacy concerns, and high costs. Motivated by the observation that these EM signals are not only strong and measurable but also rich in gesture-related information, we propose EMGesture, a novel contactless interaction technique that leverages the electromagnetic (EM) signals from Qi wireless chargers for gesture recognition. EMGesture analyzes the distinctive EM features and employs a robust classification model. The end-to-end framework enables it capable of accurately interpreting user intent. Experiments involving 30 participants, 10 mobile devices, and 5 chargers showed that EMGesture achieves over 97\% recognition accuracy. Corresponding user studies also confirmed higher usability and convenience, which demonstrating that EMGesture is a practical, privacy-conscious, and cost-effective solution for pervasive interaction.}
+}

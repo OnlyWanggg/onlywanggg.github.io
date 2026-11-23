@@ -1,0 +1,60 @@
+---
+layout: default
+---
+{% comment %}
+  Project page. Front matter:
+    badges:  [{label, tone: accent|warm|venue}]   chips under the description
+    metrics: [{value, label}]                     read-out strip
+    actions: [{label, url, icon, primary}]        buttons (url may be '#demo' or external)
+{% endcomment %}
+{% include page-languages.liquid %}
+{% assign projects_url = '/projects/' %}
+{% if is_chinese %}{% assign projects_url = '/zh/projects/' %}{% endif %}
+{% assign slug = english_url | remove_first: '/projects/' | remove: '/' %}
+<article class="tpage project-page">
+  <header class="page-band">
+    <div class="wrap page-head">
+      <p class="crumbs">
+        <span class="prompt">~</span><a href="{{ projects_url | relative_url }}">/projects</a>/{{ slug }}
+      </p>
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% if page.description %}<p class="page-desc">{{ page.description }}</p>{% endif %}
+      {% if page.badges %}
+        <ul class="chip-row">
+          {% for b in page.badges %}
+            <li class="chip{% if b.tone == 'accent' %} chip-accent{% elsif b.tone == 'warm' %} chip-warm{% elsif b.tone == 'venue' %} chip-venue{% endif %}">{{ b.label }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+      {% if page.metrics %}
+        <dl class="metric-strip">
+          {% for m in page.metrics %}
+            <div><dt>{{ m.label }}</dt><dd>{{ m.value }}</dd></div>
+          {% endfor %}
+        </dl>
+      {% endif %}
+      {% if page.actions %}
+        <div class="action-row">
+          {% for a in page.actions %}
+            {% assign action_url = a.url %}
+            {% unless action_url contains '://' or action_url contains '#' %}{% assign action_url = action_url | relative_url %}{% endunless %}
+            <a class="tbtn{% if a.primary %} tbtn-primary{% endif %}" href="{{ action_url }}">{% if a.icon %}<i class="{{ a.icon }}" aria-hidden="true"></i>{% endif %}{{ a.label }}</a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </header>
+  <div class="wrap page-body">
+    <div class="prose">
+      {{ content }}
+    </div>
+    {% if page.related_publications %}
+      <section class="refs">
+        <h2 class="sub-head">{% if is_chinese %}相关论文{% else %}Publication{% endif %}</h2>
+        <div class="publications">
+          {% bibliography --cited_in_order --group_by none %}
+        </div>
+      </section>
+    {% endif %}
+  </div>
+</article>

@@ -1,18 +1,28 @@
 ---
-layout: page
+layout: project
 title: SingSprite
-description: Helping blind users interact with home appliances through the hum of their power supplies. ACM/IEEE SenSys 2026.
+description: Helping blind users interact with home appliances through the hum of their power supplies.
 img: assets/img/projects/singsprite_teaser.png
 importance: 2
 permalink: /projects/singsprite/
 related_publications: true
+badges:
+  - { label: "SenSys 2026", tone: venue }
+  - { label: "CCF-B", tone: accent }
+  - { label: "First student author" }
+  - { label: "Oral · SenSys 2026", tone: warm }
+metrics:
+  - { value: "0.95", label: "F1, 100 appliances" }
+  - { value: "0.92", label: "F1, 8 device types" }
+  - { value: "16", label: "blind participants" }
+  - { value: "1.5 s", label: "per interaction" }
+actions:
+  - { label: "Watch demo", url: "#demo", icon: "fa-solid fa-play", primary: true }
+  - { label: "Paper PDF", url: /assets/pdf/SingSprite_SenSys2026.pdf, icon: "fa-solid fa-file-pdf" }
+  - { label: "ACM Digital Library", url: "https://doi.org/10.1145/3774906.3800505", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
-**ACM/IEEE SenSys (CCF B)** · First student author · May 2026
-
-<a class="btn btn-sm project-paper-link" href="https://doi.org/10.1145/3774906.3800505">ACM Digital Library</a>
-
-Touchscreen appliances give blind users no tactile feedback, and it is hard for them to tell whether a device is on or which program it is running. **SingSprite** lets a smartphone or smartwatch recognize nearby appliances and their working states from the high-frequency "humming" that their power-supply modules emit, and reports back through voice and vibration {% cite yang2026singsprite %}.
+Touchscreen appliances give blind users no tactile feedback, and it is hard for them to tell whether a device is on or which program it is running. **SingSprite** lets a smartphone or smartwatch recognize nearby appliances and their working states from the high-frequency "humming" that their power-supply modules emit, and reports back through voice and vibration {% cite yang2026singsprite %}. Published in May 2026.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -22,6 +32,10 @@ Touchscreen appliances give blind users no tactile feedback, and it is hard for 
 <div class="caption">
     The wearable device picks up the unique sound signature of each appliance and tells the user which appliance is nearby and what state it is in.
 </div>
+
+## Demo {#demo}
+
+{% include video-figure.liquid src="/assets/video/singsprite-demo.mp4" poster="/assets/img/demos/singsprite-demo.jpg" portrait=true duration="2:03" label="SingSprite demo video" caption="SingSprite demo: recognizing appliances and their states from power-supply sound." %}
 
 ### Why
 
@@ -63,6 +77,4 @@ The system depends on an appliance producing a usable acoustic signature. Recogn
 
 ### My role
 
-I helped implement the system and contributed to experimental data collection and analysis. I am the first student author.
-
-[Download PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})
+I helped implement the system and contributed to experimental data collection and analysis. I am the first student author, and I gave the oral presentation at SenSys 2026 in Saint-Malo, France.

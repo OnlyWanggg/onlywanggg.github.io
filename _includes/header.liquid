@@ -1,12 +1,12 @@
 {% include page-languages.liquid %}
 {% assign home_url = '/' %}
-{% assign home_label = 'home' %}
+{% assign home_label = 'Home' %}
 {% assign site_name = 'Weiyi Wang' %}
 {% assign alternate_url = '/zh/' %}
 {% assign alternate_label = '中文' %}
 {% assign alternate_language = 'zh-CN' %}
 {% assign alternate_title = '切换到中文版' %}
-{% assign theme_label = 'Change color theme' %}
+{% assign theme_label = 'Switch between dark and light theme' %}
 {% assign search_label = 'Open search' %}
 {% if chinese_page %}{% assign alternate_url = chinese_url %}{% endif %}
 {% if is_chinese %}
@@ -14,59 +14,59 @@
   {% assign home_label = '首页' %}
   {% assign site_name = '王唯逸' %}
   {% assign alternate_url = english_url %}
-  {% assign alternate_label = 'English' %}
+  {% assign alternate_label = 'EN' %}
   {% assign alternate_language = 'en' %}
   {% assign alternate_title = 'Switch to English' %}
-  {% assign theme_label = '切换配色主题' %}
+  {% assign theme_label = '切换深色 / 浅色主题' %}
   {% assign search_label = '打开搜索' %}
 {% endif %}
-<header class="site-header{% if site.navbar_fixed %} sticky-top{% endif %}">
-  <nav id="navbar" class="navbar navbar-light" aria-label="{% if is_chinese %}主导航{% else %}Main navigation{% endif %}">
-    <div class="container">
-      {% if page.url != home_url %}
-        <a class="navbar-brand" href="{{ home_url | relative_url }}">{{ site_name }}</a>
-      {% endif %}
-      <a class="language-switch" href="{{ alternate_url | relative_url }}" lang="{{ alternate_language }}" hreflang="{{ alternate_language }}" aria-label="{{ alternate_title }}">{{ alternate_label }}</a>
-      <div class="navbar-collapse navbar-collapse-main" id="navbarNav">
-        <ul class="navbar-nav navbar-menu-list">
-          <li class="nav-item {% if page.url == home_url %}active{% endif %}">
-            <a class="nav-link" href="{{ home_url | relative_url }}"{% if page.url == home_url %} aria-current="page"{% endif %}>{{ home_label }}</a>
+<header class="site-header">
+  <nav class="tnav" aria-label="{% if is_chinese %}主导航{% else %}Main navigation{% endif %}">
+    <div class="wrap tnav-inner">
+      <a class="brand" href="{{ home_url | relative_url }}">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" focusable="false">
+            <rect x="1.5" y="1.5" width="21" height="21" rx="5.5" stroke="currentColor" stroke-opacity=".45" />
+            <path d="M5 12h2.6l1.8-4.6 2.6 9.2 2.6-9.2 1.8 4.6H19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-name">{{ site_name }}</span>
+      </a>
+      <ul class="tnav-links">
+        <li>
+          <a href="{{ home_url | relative_url }}"{% if page.url == home_url %} class="is-active" aria-current="page"{% endif %}>{{ home_label }}</a>
+        </li>
+        {% assign navigation_pages = site.pages | where: 'nav', true | sort: 'nav_order' %}
+        {% for nav_page in navigation_pages %}
+          {% assign nav_label = nav_page.title %}
+          {% assign nav_url = nav_page.url %}
+          {% if is_chinese and nav_page.nav_zh %}
+            {% assign nav_label = nav_page.nav_zh %}
+            {% assign nav_url = nav_url | prepend: '/zh' %}
+          {% endif %}
+          <li>
+            <a href="{{ nav_url | relative_url }}"{% if page.url contains nav_url %} class="is-active"{% endif %}{% if page.url == nav_url %} aria-current="page"{% endif %}>{{ nav_label }}</a>
           </li>
-          {% assign navigation_pages = site.pages | where: 'nav', true | sort: 'nav_order' %}
-          {% for nav_page in navigation_pages %}
-            {% assign nav_label = nav_page.title %}
-            {% assign nav_url = nav_page.url %}
-            {% if is_chinese and nav_page.nav_zh %}
-              {% assign nav_label = nav_page.nav_zh %}
-              {% assign nav_url = nav_url | prepend: '/zh' %}
-            {% endif %}
-            <li class="nav-item {% if page.url contains nav_url %}active{% endif %}">
-              <a class="nav-link" href="{{ nav_url | relative_url }}"{% if page.url == nav_url %} aria-current="page"{% endif %}>{{ nav_label }}</a>
-            </li>
-          {% endfor %}
-          {% if site.search_enabled %}
-            <li class="nav-item">
-              <button id="search-toggle" type="button" aria-haspopup="dialog" aria-controls="site-search" title="{{ search_label }}" aria-label="{{ search_label }}">
-                <span class="nav-link"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <kbd id="search-shortcut">Ctrl K</kbd></span>
-              </button>
-            </li>
-          {% endif %}
-          {% if site.enable_darkmode %}
-            <li class="toggle-container">
-              <button id="light-toggle" type="button" title="{{ theme_label }}" aria-label="{{ theme_label }}">
-                <i class="fa-half-sun-moon" id="light-toggle-system"></i>
-                <i class="fa-solid fa-moon" id="light-toggle-dark"></i>
-                <i class="fa-solid fa-sun" id="light-toggle-light"></i>
-              </button>
-            </li>
-          {% endif %}
-        </ul>
+        {% endfor %}
+      </ul>
+      <div class="tnav-tools">
+        {% if site.search_enabled %}
+          <button id="search-toggle" class="tool-btn" type="button" aria-haspopup="dialog" aria-controls="site-search" title="{{ search_label }}" aria-label="{{ search_label }}">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <kbd id="search-shortcut">Ctrl K</kbd>
+          </button>
+        {% endif %}
+        <a class="tool-btn" href="{{ alternate_url | relative_url }}" lang="{{ alternate_language }}" hreflang="{{ alternate_language }}" aria-label="{{ alternate_title }}" title="{{ alternate_title }}">{{ alternate_label }}</a>
+        {% if site.enable_darkmode %}
+          <button id="light-toggle" class="tool-btn" type="button" title="{{ theme_label }}" aria-label="{{ theme_label }}">
+            <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+            <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+          </button>
+        {% endif %}
       </div>
     </div>
   </nav>
   {% if site.enable_progressbar %}
-    <progress id="progress" value="0" aria-hidden="true">
-      <div class="progress-container"><span class="progress-bar"></span></div>
-    </progress>
+    <progress id="progress" value="0" aria-hidden="true"></progress>
   {% endif %}
 </header>

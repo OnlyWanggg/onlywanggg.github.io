@@ -1,18 +1,27 @@
 ---
-layout: page
+layout: project
 title: MagHarp
-description: Turning the in-car wireless charger into a touch-free gesture sensor. IMWUT / UbiComp 2026, first author.
+description: Turning the in-car wireless charger into a touch-free gesture sensor.
 img: assets/img/projects/magharp_teaser.png
 importance: 1
 permalink: /projects/magharp/
 related_publications: true
+badges:
+  - { label: "IMWUT / UbiComp 2026", tone: venue }
+  - { label: "CCF-A", tone: accent }
+  - { label: "First author" }
+  - { label: "Oral · UbiComp/ISWC 2026", tone: warm }
+metrics:
+  - { value: "97.6%", label: "accuracy, 7 gestures" }
+  - { value: "3,500", label: "gesture samples" }
+  - { value: "5 × 4", label: "chargers × phones" }
+  - { value: "20 cm", label: "sensing range" }
+actions:
+  - { label: "Paper PDF", url: /assets/pdf/MagHarp_IMWUT2026.pdf, icon: "fa-solid fa-file-pdf", primary: true }
+  - { label: "ACM Digital Library", url: "https://doi.org/10.1145/3831984", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
-**ACM IMWUT / UbiComp (CCF A)** · First author · September 2026
-
-<a class="btn btn-sm project-paper-link" href="https://doi.org/10.1145/3831984">ACM Digital Library</a>
-
-**MagHarp** repurposes the wireless charging pad that is already built into many cars as a near-field electromagnetic sensor, so that the driver can answer a call or change the route with a mid-air gesture: no touchscreen, no voice command, and no modification to the charger or the phone {% cite wang2026magharp %}.
+**MagHarp** repurposes the wireless charging pad that is already built into many cars as a near-field electromagnetic sensor, so that the driver can answer a call or change the route with a mid-air gesture: no touchscreen, no voice command, and no modification to the charger or the phone {% cite wang2026magharp %}. Published in September 2026.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -72,4 +81,4 @@ Touchscreens take the driver's eyes off the road. Voice assistants are slow, str
 
 ### My role
 
-First author. I designed the conductive-fabric seat prototype, built the signal-processing and gesture-recognition pipeline, and carried out the experiments.
+First author. I designed the conductive-fabric seat prototype, built the signal-processing and gesture-recognition pipeline, and carried out the experiments. I presented the paper in an oral session at UbiComp / ISWC 2026 in Shanghai.

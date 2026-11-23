@@ -1,15 +1,15 @@
 - path: /
   en: Home
   zh: 首页
-  keywords: About 简介 王唯逸 Weiyi Wang 上海交通大学 上海交大 SJTU 大连理工大学 DUT 保研 宝信 中国宝武 实习 internship
+  keywords: About 简介 王唯逸 Weiyi Wang 上海交通大学 上海交大 SJTU 大连理工大学 DUT 保研 宝信 中国宝武 实习 internship demo 演示 视频 video education 教育 honors 荣誉
 - path: /publications/
   en: Publications
   zh: 论文
-  keywords: 发表 学术成果 research publications ACM IMWUT UbiComp SenSys CCF
+  keywords: 发表 学术成果 research publications ACM IMWUT UbiComp SenSys CCF arXiv preprint 预印本 EMGesture ClawGuard wireless charger 无线充电 电磁侧信道 EM side channel
 - path: /projects/
   en: Projects
   zh: 项目
-  keywords: research engineering 科研课题 工程系统
+  keywords: research engineering 科研课题 工程系统 demo 演示
 - path: /awards/
   en: Awards
   zh: 获奖
@@ -25,12 +25,12 @@
 - path: /projects/magharp/
   en: MagHarp
   zh: MagHarp · 车载隔空手势
-  keywords: IMWUT UbiComp 无线充电 车载手势 电磁 Qi2 gesture 360 kHz 第一作者
+  keywords: IMWUT UbiComp 无线充电 车载手势 电磁 Qi2 gesture 360 kHz 第一作者 Eyes-Free Touch-Free Worry-Free
 - path: /projects/singsprite/
   en: SingSprite
   zh: SingSprite · 家电听觉感知
-  keywords: SenSys 家电 开关电源 声学 盲人 无障碍 appliance accessibility acoustic 学生第一作者
+  keywords: SenSys 家电 开关电源 声学 盲人 无障碍 appliance accessibility acoustic 学生第一作者 demo 演示 视频 video
 - path: /projects/labmonitor/
   en: Lab-Instrument Management
   zh: 实验室大型设备管理
-  keywords: lab labmonitor Jetson TensorRT Home Assistant 传感器 边缘计算 离心机 仪器监测 演示 视频 demo
+  keywords: lab labmonitor Jetson TensorRT Home Assistant 传感器 边缘计算 离心机 仪器监测 演示 视频 demo SJTU Smart Equipment Manager 大型仪器 智能管理 大型设备

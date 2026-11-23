@@ -1,0 +1,25 @@
+{% comment %} One shared video player; any link with data-video opens it (assets/tech/tech.js). {% endcomment %}
+{% if page.lang == 'zh-CN' %}
+  {% assign dialog_label = '演示视频' %}
+  {% assign close_label = '关闭视频' %}
+  {% assign more_label = '查看项目 →' %}
+{% else %}
+  {% assign dialog_label = 'Demo video' %}
+  {% assign close_label = 'Close video' %}
+  {% assign more_label = 'Open project →' %}
+{% endif %}
+<dialog id="demo-dialog" class="demo-dialog" aria-labelledby="demo-dialog-title">
+  <div class="demo-dialog-head">
+    <h2 id="demo-dialog-title">{{ dialog_label }}</h2>
+    <form method="dialog">
+      <button class="tool-btn" type="submit" aria-label="{{ close_label }}" title="{{ close_label }}">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </form>
+  </div>
+  <video controls playsinline preload="none"></video>
+  <div class="demo-dialog-foot">
+    <p id="demo-dialog-desc"></p>
+    <a id="demo-dialog-link" class="link-arrow" href="#" hidden>{{ more_label }}</a>
+  </div>
+</dialog>
