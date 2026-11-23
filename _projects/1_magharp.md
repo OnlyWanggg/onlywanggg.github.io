@@ -1,12 +1,16 @@
 ---
 layout: page
 title: MagHarp
-description: Turning the in-car wireless charger into a touch-free gesture sensor. IMWUT / UbiComp 2026, sole first author.
+description: Turning the in-car wireless charger into a touch-free gesture sensor. IMWUT / UbiComp 2026, first author.
 img: assets/img/projects/magharp_teaser.png
 importance: 1
 permalink: /projects/magharp/
 related_publications: true
 ---
+
+**ACM IMWUT / UbiComp (CCF A)** · First author · September 2026
+
+<a class="btn btn-sm project-paper-link" href="https://doi.org/10.1145/3831984">ACM Digital Library</a>
 
 **MagHarp** repurposes the wireless charging pad that is already built into many cars as a near-field electromagnetic sensor, so that the driver can answer a call or change the route with a mid-air gesture: no touchscreen, no voice command, and no modification to the charger or the phone {% cite wang2026magharp %}.
 
@@ -68,4 +72,4 @@ Touchscreens take the driver's eyes off the road. Voice assistants are slow, str
 
 ### My role
 
-Sole first author. I designed the conductive-fabric seat prototype, built the signal-processing and gesture-recognition pipeline, and carried out the experiments.
+First author. I designed the conductive-fabric seat prototype, built the signal-processing and gesture-recognition pipeline, and carried out the experiments.

@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Peer-reviewed publications in reverse chronological order. Click Abs / Bib / PDF for details.
+description: Peer-reviewed publications in reverse chronological order. Select a title for the project overview.
 nav: true
 nav_zh: 论文
 nav_order: 2

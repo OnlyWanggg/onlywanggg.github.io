@@ -20,6 +20,7 @@ cv:
         start_date: 2025-09
         end_date: present
         highlights:
+          - "Admitted through the recommendation-based graduate admission program."
           - "GPA: 3.82 / 4.00"
           - "Research interests: multimodal sensing, edge AI, ubiquitous computing and HCI, IoT"
           - "Selected courses: Principles and Design of Sensing Systems (A+), Frontiers of Autonomous Driving Technology (A+), Mobile Intelligent Sensing (A), Neural Network Theory and Applications (A)"
@@ -52,12 +53,12 @@ cv:
           - Longyuan Ge
           - Leo Linqian Gan
           - Guangtao Xue
-        journal: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026)"
+        journal: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026, CCF A, first author)"
         date: 2026-09
         doi: 10.1145/3831984
         # shown on the web page only (RenderCV prints authors / journal / DOI itself)
         url: https://doi.org/10.1145/3831984
-        publisher: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026)"
+        publisher: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026, CCF A, first author)"
         summary: "**Weiyi Wang**, Lanqing Yang, Guo Yu, Qinfei Fan, Jeffery Wu, Longyuan Ge, Leo Linqian Gan, Guangtao Xue"
 
       - title: "SingSprite: Non-Tactile Appliance Interaction for the Blind through Power-Supply Acoustic Signatures"
@@ -69,18 +70,22 @@ cv:
           - Yi-Chao Chen
           - Guangtao Xue
           - Ahmad Ali
-        journal: "ACM/IEEE SenSys 2026, pp. 933-946, Saint Malo, France"
+        journal: "ACM/IEEE SenSys 2026 (CCF B, first student author), pp. 933-946, Saint-Malo, France"
         date: 2026-05
         doi: 10.1145/3774906.3800505
         url: https://doi.org/10.1145/3774906.3800505
-        publisher: "ACM/IEEE SenSys 2026, pp. 933-946, Saint Malo, France"
+        publisher: "ACM/IEEE SenSys 2026 (CCF B, first student author), pp. 933-946, Saint-Malo, France"
         summary: "Lanqing Yang, **Weiyi Wang**, Yongzhao Zhang, Yixin Liu, Yi-Chao Chen, Guangtao Xue, Ahmad Ali"
+
+    Conference Presentations:
+      - bullet: "Oral presentation of MagHarp, UbiComp / ISWC, Shanghai, China (October 2026)"
+      - bullet: "Oral presentation of SingSprite, ACM/IEEE SenSys, Saint-Malo, France (May 2026)"
 
     Projects:
       - name: "MagHarp: In-Car Mid-Air Gesture Interaction by Repurposing Wireless Chargers"
         start_date: 2024-12
         end_date: 2026-06
-        summary: "Sole first author, Proc. ACM IMWUT (UbiComp 2026)"
+        summary: "First author, ACM IMWUT / UbiComp 2026 (CCF A)"
         highlights:
           - "Designed a low-cost seat retrofit (conductive fabric on the seat surface) that turns the driver's body into a near-field antenna, capturing hand-induced perturbations of Qi charging signals without modifying the charger or the phone."
           - "Built a pipeline of background subtraction, harmonic band selection and multi-band stitching, followed by a lightweight CNN-BiLSTM that recognizes 7 gestures (swipe, press, etc.)."
@@ -89,7 +94,7 @@ cv:
       - name: "SingSprite: Non-Tactile Appliance Interaction for Blind Users"
         start_date: 2024-12
         end_date: 2025-09
-        summary: "Second author (first student author), ACM/IEEE SenSys 2026"
+        summary: "First student author, ACM/IEEE SenSys 2026 (CCF B)"
         highlights:
           - "Phones and smartwatches identify nearby appliances and their working states from the high-frequency hum of their power supplies, with voice and vibration feedback; no tags or retrofitting needed."
           - "VMD-based noise removal, an FCN-BLSTM autoencoder for low-sampling-rate microphones, and a multi-stage LSTM (HumNet) for joint appliance and state recognition."
@@ -97,7 +102,7 @@ cv:
 
       - name: "Non-Intrusive Monitoring of Shared Laboratory Instruments"
         start_date: 2026-02
-        end_date: present
+        end_date: 2026-08
         summary: "Back-end recognition algorithms and Home Assistant front-end"
         highlights:
           - "Infers the working state and real-time rotor speed of closed commercial instruments (e.g., high-speed refrigerated centrifuges) from leaked acoustic hum and low-frequency magnetic fluctuations captured by external microphones and magnetometers."
@@ -111,6 +116,7 @@ cv:
         summary: Academic year 2025-2026
       - name: Ningbo Future Star Excellent Engineer Scholarship
         title: Ningbo Future Star Excellent Engineer Scholarship
+        date: 2026
         awarder: Shanghai Jiao Tong University
       - name: Outstanding Graduate of Liaoning Province
         title: Outstanding Graduate of Liaoning Province
@@ -135,9 +141,12 @@ cv:
         summary: Academic year 2022-2023
       - name: First Prize, the 14th Chinese Mathematics Competitions
         title: First Prize, the 14th Chinese Mathematics Competitions
+        date: 2023
         summary: National College Students' Mathematics Competition
 
     Technical Skills:
+      - label: Physics-informed sensing design
+        details: "Identify physical signatures and design task-specific sensing pipelines, using harmonics spaced about 360 kHz apart in Qi2 wireless charging for gesture sensing and switching-power-supply acoustics for appliance-state recognition."
       - label: Sensing
         details: "RF / near-field electromagnetic sensing (HackRF One SDR), acoustic and magnetic sensing, STFT, variational mode decomposition, filtering"
       - label: Machine learning

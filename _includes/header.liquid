@@ -1,6 +1,6 @@
 {% include page-languages.liquid %}
 {% assign home_url = '/' %}
-{% assign home_label = 'about' %}
+{% assign home_label = 'home' %}
 {% assign site_name = 'Weiyi Wang' %}
 {% assign alternate_url = '/zh/' %}
 {% assign alternate_label = '中文' %}
@@ -20,11 +20,11 @@
   {% assign theme_label = '切换配色主题' %}
   {% assign search_label = '打开搜索' %}
 {% endif %}
-<header>
-  <nav id="navbar" class="navbar navbar-light {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" aria-label="{% if is_chinese %}主导航{% else %}Main navigation{% endif %}">
+<header class="site-header{% if site.navbar_fixed %} sticky-top{% endif %}">
+  <nav id="navbar" class="navbar navbar-light" aria-label="{% if is_chinese %}主导航{% else %}Main navigation{% endif %}">
     <div class="container">
       {% if page.url != home_url %}
-        <a class="navbar-brand title font-weight-lighter" href="{{ home_url | relative_url }}">{{ site_name }}</a>
+        <a class="navbar-brand" href="{{ home_url | relative_url }}">{{ site_name }}</a>
       {% endif %}
       <a class="language-switch" href="{{ alternate_url | relative_url }}" lang="{{ alternate_language }}" hreflang="{{ alternate_language }}" aria-label="{{ alternate_title }}">{{ alternate_label }}</a>
       <div class="navbar-collapse navbar-collapse-main" id="navbarNav">
@@ -46,8 +46,8 @@
           {% endfor %}
           {% if site.search_enabled %}
             <li class="nav-item">
-              <button id="search-toggle" type="button" title="{{ search_label }}" aria-label="{{ search_label }}">
-                <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
+              <button id="search-toggle" type="button" aria-haspopup="dialog" aria-controls="site-search" title="{{ search_label }}" aria-label="{{ search_label }}">
+                <span class="nav-link"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <kbd id="search-shortcut">Ctrl K</kbd></span>
               </button>
             </li>
           {% endif %}

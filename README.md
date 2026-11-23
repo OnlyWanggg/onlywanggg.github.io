@@ -7,18 +7,21 @@ Source of my personal academic homepage, built with [al-folio](https://github.co
 | 想改的内容 | 文件 |
 |---|---|
 | 姓名、网址、站点描述、功能开关 | `_config.yml` |
-| 首页简介、头像旁的单位信息 | `_pages/about.md`；头像 `assets/img/prof_pic.jpg` |
-| 联系方式图标（邮箱、GitHub、Scholar、ORCID、CV） | `_data/socials.yml` |
-| 论文列表 | `_bibliography/papers.bib`（`selected = {true}` 会出现在首页；缩略图放 `assets/img/publication_preview/`，PDF 放 `assets/pdf/`） |
+| 首页经历与获奖摘要 | `_pages/about.md`、`_pages/zh/about.md`；头像 `assets/img/prof_pic.jpg` |
+| 首页联系方式（邮箱、GitHub、Google Scholar） | `_data/socials.yml` |
+| 论文列表 | `_bibliography/papers.bib`（`website` 指向站内项目介绍，`doi` 对应 ACM 原文，`month`、`ccf` 和 `author_role_*` 控制展示信息） |
 | 会议 / 期刊徽章颜色 | `_data/venues.yml` |
 | 新闻 | `_news/` 下每条一个 `.md` 文件 |
-| 项目页 | `_projects/` 下每个项目一个 `.md` 文件；图片放 `assets/img/projects/` |
+| 项目页 | `_projects/` 下每个项目一个 `.md` 文件；图片放 `assets/img/projects/`，设备管理演示视频放 `assets/video/` |
 | 获奖页（中英文奖项名称和年份） | `_data/awards.yml`；CV 的奖项摘要独立维护 |
-| CV 页面与 PDF 简历 | `_data/cv.yml`；推送后 `Render a CV` workflow 用 RenderCV 生成 `assets/rendercv/rendercv_output/Weiyi_Wang_CV.pdf` |
+| 英文 CV 页面与 PDF | `_data/cv.yml`；用 RenderCV 生成 `assets/rendercv/rendercv_output/Weiyi_Wang_CV.pdf` |
+| 中文 CV 页面与 PDF | `_pages/zh/cv.md`；运行 `python bin/render_chinese_cv.py`，输出 `assets/pdf/Weiyi_Wang_CV_ZH.pdf` |
+| 双语站内搜索 | `_data/search.yml`，可为页面添加中英文关键词 |
+| 双语字体与页面样式 | `assets/css/languages.css` |
 
 ## 中英文内容
 
-英文页面保持现有网址，中文版在 `/zh/`。导航栏自动连接同一页面的另一种语言。更新简介、项目或简历时，同步编辑 `_pages/zh/` 中的中文版。动态在同一个 `_news/` 文件中维护英文正文和 `content_zh`。两种语言共用图片、BibTeX 和公开 PDF；中文版简历页面链接的是英文 PDF。
+英文页面保持现有网址，中文版在 `/zh/`。导航栏自动连接同一页面的另一种语言。更新简介、项目或简历时，同步编辑 `_pages/zh/` 中的中文版。动态在同一个 `_news/` 文件中维护英文正文和 `content_zh`。两种语言共用图片和 BibTeX，简历页均提供中英文 PDF。生成中文 PDF 需要 `markdown-it-py`、`playwright`、Chrome 或 Chromium 和中文字体。可用 `CHROME_PATH` 指定系统浏览器，或运行 `playwright install chromium`。
 
 ## 部署（GitHub Pages）
 
@@ -26,7 +29,7 @@ Source of my personal academic homepage, built with [al-folio](https://github.co
 2. 推送到 `main` 后，**Deploy site** 会构建并发布。也可在 Actions 手动运行。
 3. 访问 `https://onlywanggg.github.io`。
 
-修改 `_data/cv.yml` 后，Render a CV 会把新的 PDF 提交回仓库。GitHub 不会因为这次提交再次触发部署，所以需要等它完成后，到 Actions → Deploy site → **Run workflow** 手动重新部署一次。
+更新简历时，可先生成 PDF 并与数据文件一同推送。若交给 Render a CV 生成英文 PDF，等该工作流提交后，到 Actions → Deploy site → **Run workflow** 发布最新版本。
 
 ## 本站相对 al-folio 模板的改动
 

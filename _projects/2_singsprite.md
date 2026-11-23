@@ -8,6 +8,10 @@ permalink: /projects/singsprite/
 related_publications: true
 ---
 
+**ACM/IEEE SenSys (CCF B)** · First student author · May 2026
+
+<a class="btn btn-sm project-paper-link" href="https://doi.org/10.1145/3774906.3800505">ACM Digital Library</a>
+
 Touchscreen appliances give blind users no tactile feedback, and it is hard for them to tell whether a device is on or which program it is running. **SingSprite** lets a smartphone or smartwatch recognize nearby appliances and their working states from the high-frequency "humming" that their power-supply modules emit, and reports back through voice and vibration {% cite yang2026singsprite %}.
 
 <div class="row justify-content-sm-center">
@@ -59,6 +63,6 @@ The system depends on an appliance producing a usable acoustic signature. Recogn
 
 ### My role
 
-Second author (first student author).
+First student author.
 
-[Paper DOI](https://doi.org/10.1145/3774906.3800505) · [Download PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})
+[Download PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})

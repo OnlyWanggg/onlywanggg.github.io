@@ -379,6 +379,9 @@ enable_publication_badges:
 filtered_bibtex_keywords:
   [
     abbr,
+    author_role_en,
+    author_role_zh,
+    ccf,
     abstract,
     additional_info,
     altmetric,

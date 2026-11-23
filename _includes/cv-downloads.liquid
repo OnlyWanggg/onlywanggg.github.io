@@ -1,0 +1,11 @@
+{% assign cv_zh = '/assets/pdf/Weiyi_Wang_CV_ZH.pdf' | relative_url %}
+{% assign cv_en = site.data.socials.cv_pdf | relative_url %}
+<p class="cv-downloads">
+  {% if page.lang == 'zh-CN' %}
+    <a class="btn btn-sm project-paper-link" href="{{ cv_zh }}" download>下载中文简历 PDF</a>
+    <a class="btn btn-sm project-paper-link" href="{{ cv_en }}" download>下载英文简历 PDF</a>
+  {% else %}
+    <a class="btn btn-sm project-paper-link" href="{{ cv_en }}" download>Download English CV</a>
+    <a class="btn btn-sm project-paper-link" href="{{ cv_zh }}" download>Download Chinese CV</a>
+  {% endif %}
+</p>

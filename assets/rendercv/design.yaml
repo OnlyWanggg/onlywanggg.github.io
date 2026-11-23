@@ -9,7 +9,18 @@ design:
     left_margin: 0.58in
     right_margin: 0.58in
     show_footer: true
-    show_top_note: true
+    show_top_note: false
+  typography:
+    line_spacing: 0.48em
+    alignment: left
+  header:
+    space_below_name: 0.38cm
+    space_below_connections: 0.4cm
+  section_titles:
+    space_above: 0.38cm
+    space_below: 0.22cm
+  sections:
+    space_between_regular_entries: 0.78em
   templates:
     # _data/cv.yml keeps an author line in `summary` for the web CV page;
     # leave SUMMARY out here so the PDF does not print the authors twice.

@@ -1,0 +1,20 @@
+{% assign sensor_label = 'Surface-mounted sensing unit' %}
+{% assign jetson_label = 'Jetson edge computer' %}
+{% if page.lang == 'zh-CN' %}
+  {% assign sensor_label = '贴附式多传感器采集单元' %}
+  {% assign jetson_label = 'Jetson 边缘计算设备' %}
+{% endif %}
+<div class="labmonitor-photos">
+  <figure>
+    <a href="{{ '/assets/img/projects/labmonitor-sensors.jpg' | relative_url }}">
+      <img src="{{ '/assets/img/projects/labmonitor-sensors.jpg' | relative_url }}" alt="{{ sensor_label }}" loading="lazy">
+    </a>
+    <figcaption>{{ sensor_label }}</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ '/assets/img/projects/labmonitor-jetson.jpg' | relative_url }}">
+      <img src="{{ '/assets/img/projects/labmonitor-jetson.jpg' | relative_url }}" alt="{{ jetson_label }}" loading="lazy">
+    </a>
+    <figcaption>{{ jetson_label }}</figcaption>
+  </figure>
+</div>

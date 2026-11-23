@@ -1,0 +1,36 @@
+- path: /
+  en: Home
+  zh: 首页
+  keywords: About 简介 王唯逸 Weiyi Wang 上海交通大学 上海交大 SJTU 大连理工大学 DUT 保研 宝信 中国宝武 实习 internship
+- path: /publications/
+  en: Publications
+  zh: 论文
+  keywords: 发表 学术成果 research publications ACM IMWUT UbiComp SenSys CCF
+- path: /projects/
+  en: Projects
+  zh: 项目
+  keywords: research engineering 科研课题 工程系统
+- path: /awards/
+  en: Awards
+  zh: 获奖
+  keywords: honors national scholarship 国家奖学金 宁波未来之星 比亚迪 全国大学生数学竞赛 美赛 数学建模 H奖 H 奖 优秀毕业生
+- path: /cv/
+  en: CV and PDF downloads
+  zh: 简历及 PDF 下载
+  keywords: resume 简历 技能 学生工作 物理特性 360 kHz
+- path: /news/
+  en: News and conference talks
+  zh: 动态与会议报告
+  keywords: 新闻 口头报告 口头汇报 上台 会议照片 上海 UbiComp ISWC SenSys Saint-Malo 圣马洛 oral presentation
+- path: /projects/magharp/
+  en: MagHarp
+  zh: MagHarp · 车载隔空手势
+  keywords: IMWUT UbiComp 无线充电 车载手势 电磁 Qi2 gesture 360 kHz 第一作者
+- path: /projects/singsprite/
+  en: SingSprite
+  zh: SingSprite · 家电听觉感知
+  keywords: SenSys 家电 开关电源 声学 盲人 无障碍 appliance accessibility acoustic 学生第一作者
+- path: /projects/labmonitor/
+  en: Lab-Instrument Management
+  zh: 实验室大型设备管理
+  keywords: lab labmonitor Jetson TensorRT Home Assistant 传感器 边缘计算 离心机 仪器监测 演示 视频 demo

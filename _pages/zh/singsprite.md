@@ -9,6 +9,10 @@ project_card: true
 importance: 2
 ---
 
+**ACM/IEEE SenSys（CCF B 类）** · 学生第一作者 · 2026 年 5 月
+
+<a class="btn btn-sm project-paper-link" href="https://doi.org/10.1145/3774906.3800505">ACM 论文原文</a>
+
 触屏家电缺少触觉反馈，盲人用户往往难以判断设备是否开启或正在执行哪个程序。**SingSprite** 让手机和智能手表从电源模块发出的高频声中识别附近家电及其状态，并通过语音和振动反馈。{% cite yang2026singsprite %}
 
 {% include figure.liquid loading="eager" path="assets/img/projects/singsprite_teaser.png" alt="SingSprite 辅助家电交互示意图" class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -46,6 +50,6 @@ importance: 2
 
 ### 我的贡献
 
-第二作者（学生第一作者）。
+学生第一作者。
 
-[论文 DOI](https://doi.org/10.1145/3774906.3800505) · [下载论文 PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})
+[下载论文 PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})

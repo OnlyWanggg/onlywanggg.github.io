@@ -1,38 +1,34 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: M.Eng. student at <a href='https://www.sjtu.edu.cn/'>Shanghai Jiao Tong University</a> &middot; Multimodal Sensing &middot; Edge AI &middot; Ubiquitous Computing
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>School of Computer Science</p>
-    <p>Shanghai Jiao Tong University</p>
-    <p>Shanghai, China</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 7
-
-latest_posts:
-  enabled: false
+profile_image: prof_pic.jpg
+subtitle: M.Eng. student at Shanghai Jiao Tong University · Intern at Baosight Software
+summary: I build sensing and interaction systems around the signals devices already emit, from the electromagnetic field of a wireless charger to the sound of a switching power supply. My research spans multimodal sensing, edge AI, ubiquitous computing, and human–computer interaction.
 ---
 
-Hi! I am **Weiyi Wang** (王唯逸), a master's student in Electronic Information at the School of Computer Science, [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/) (SJTU), since September 2025. I received my B.Eng. in Computer Science and Technology from [Dalian University of Technology](https://www.dlut.edu.cn/) (DUT) in 2025, ranking 5/143 in my major.
+## Education and experience
 
-My research spans **multimodal sensing**, **edge AI**, and **ubiquitous computing & human-computer interaction**. I like to turn signals that everyday devices already emit, such as the electromagnetic field of a wireless charger, the hum of a power supply, or the magnetic field of a spinning motor, into new channels for sensing and interaction, and to build systems that keep working outside the lab.
+- **Shanghai Jiao Tong University** · M.Eng. in Electronic Information, School of Computer Science · Sep 2025–present. Admitted through the recommendation-based graduate admission program. GPA **3.82/4.00**.
+- **Dalian University of Technology** · B.Eng. in Computer Science and Technology · Sep 2021–Jun 2025. Ranked **5/143** in my major (top 3.5%), with a weighted average of 90.89/100.
+- **Baosight Software (China Baowu)** · Intern since Sep 1, 2026.
 
-- **[MagHarp]({{ '/projects/magharp/' | relative_url }})**: turns the in-car wireless charger into a touch-free gesture sensor, recognizing 7 gestures with 97.6% accuracy (_IMWUT / UbiComp 2026_, sole first author).
-- **[SingSprite]({{ '/projects/singsprite/' | relative_url }})**: lets blind users identify home appliances and their working states from power-supply acoustic signatures, with an F1 score of 0.95 over 100 appliances (_SenSys 2026_).
-- **[Lab-instrument monitoring]({{ '/projects/labmonitor/' | relative_url }})**: non-intrusive acoustic and magnetic sensing running on NVIDIA Jetson with TensorRT, integrated with Home Assistant and deployed at SJTU.
+## Research and conference talks
 
-I have been interning at [Shanghai Baosight Software (China Baowu)](https://www.baosight.com/about) since September 1, 2026.
+- **[MagHarp]({{ '/projects/magharp/' | relative_url }})** uses the electromagnetic field of an in-car wireless charger to recognize seven touch-free hand gestures with **97.6% average accuracy**. First author, ACM IMWUT / UbiComp (**CCF A**). Published in September 2026. I gave an **oral presentation** at UbiComp / ISWC on October 13–15, 2026, in Shanghai.
+- **[SingSprite]({{ '/projects/singsprite/' | relative_url }})** uses sound from switching power supplies to help blind users identify appliances and their operating states. It achieved **F1 of 0.95** across 100 appliances. First student author, ACM/IEEE SenSys (**CCF B**). Published in May 2026. I gave an **oral presentation** at SenSys on May 11–14, 2026, in Saint-Malo, France.
 
-I am open to research collaborations, as well as PhD and industry opportunities in mobile and ubiquitous sensing, IoT, and edge intelligence.
+[Publications]({{ '/publications/' | relative_url }}) · [Conference photos and news]({{ '/news/' | relative_url }})
+
+## Engineering deployment
+
+- **[Lab-Instrument Management]({{ '/projects/labmonitor/' | relative_url }})** · Feb–Aug 2026. I designed the recognition algorithms and built the Home Assistant interface. Surface-mounted sensors collect acoustic and magnetic signals. A Jetson classifies centrifuge states and estimates rotor speed in real time. The system was deployed at SJTU's School of Life Sciences. [Watch the demo]({{ '/projects/labmonitor/#demo' | relative_url }}).
+
+## Selected awards and leadership
+
+- **National Scholarship, twice** · Undergraduate (2022–23) and graduate (2025–26).
+- **First Prize, National College Students’ Mathematics Competition** (2023) and **Honorable Mention (H), Mathematical Contest in Modeling** (2024).
+- **Ningbo Future Star Excellent Engineer Scholarship** (2026), **BYD Scholarship** (2024), and **Outstanding Graduate of Liaoning Province and of Dalian University of Technology** (2025). Also named a DUT Merit Student in 2022, 2023, and 2024.
+- **Student leadership** · Class monitor at SJTU and DUT, and vice minister of DUT’s Student Self-Management Committee and peer mentor at DUT.
+
+[All awards]({{ '/awards/' | relative_url }})

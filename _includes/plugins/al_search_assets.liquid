@@ -1,0 +1,26 @@
+{% include page-languages.liquid %}
+<dialog id="site-search" aria-labelledby="site-search-title">
+  <div class="search-heading">
+    <h2 id="site-search-title">{% if is_chinese %}站内搜索{% else %}Search the site{% endif %}</h2>
+    <form method="dialog"><button class="search-close" aria-label="{% if is_chinese %}关闭搜索{% else %}Close search{% endif %}">×</button></form>
+  </div>
+  <input id="site-search-input" type="search" autocomplete="off" autofocus
+    aria-label="{% if is_chinese %}搜索关键词{% else %}Search keywords{% endif %}"
+    placeholder="{% if is_chinese %}搜索论文、项目、奖项…{% else %}Search papers, projects, awards…{% endif %}">
+  <ul class="search-results" id="site-search-results">
+    {% for item in site.data.search %}
+      {% if is_chinese %}
+        {% assign label = item.zh %}
+        {% assign path = item.path | prepend: '/zh' %}
+      {% else %}
+        {% assign label = item.en %}
+        {% assign path = item.path %}
+      {% endif %}
+      <li data-search="{{ item.en | escape }} {{ item.zh | escape }} {{ item.keywords | escape }}">
+        <a href="{{ path | relative_url }}">{{ label }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+  <p id="site-search-empty" role="status" hidden>{% if is_chinese %}没有匹配的结果。{% else %}No matching results.{% endif %}</p>
+</dialog>
+<script defer src="{{ '/assets/js/site-search.js' | relative_url | bust_file_cache }}"></script>

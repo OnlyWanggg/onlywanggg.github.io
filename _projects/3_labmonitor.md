@@ -1,32 +1,29 @@
 ---
 layout: page
-title: Lab-Instrument Monitoring
-description: Non-intrusive acoustic and magnetic sensing for shared laboratory instruments, running on the edge and deployed at SJTU.
-img: assets/img/projects/labmonitor_system.png
+title: Lab-Instrument Management
+description: Surface-mounted sensors and real-time classification on Jetson for shared laboratory instruments.
+img: assets/img/projects/labmonitor-sensors.jpg
 importance: 3
 permalink: /projects/labmonitor/
 ---
 
-Large shared instruments in life-science labs, such as high-speed refrigerated centrifuges, are mostly closed commercial devices. Administrators and users cannot see their status remotely, and connecting them to an internal control system is limited by cost and warranty terms.
+**February–August 2026** · Deployed at the School of Life Sciences, Shanghai Jiao Tong University.
 
-This project monitors them **from the outside**: the motors and compressors of these instruments leak an acoustic "hum" and low-frequency magnetic-field fluctuations while they run. External microphones and magnetometers pick up these signals, and the system infers each instrument's **working state** and **real-time rotor speed** without any modification to the device.
+Shared instruments such as high-speed refrigerated centrifuges often lack a remote status interface. We built a system that identifies their working state and estimates rotor speed using the acoustic hum and magnetic-field fluctuations produced by motors and compressors. The sensors attach to the outside of the instrument.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/projects/labmonitor_system.png" title="System pipeline" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-</div>
-<div class="caption">
-    System pipeline (schematic).
-</div>
+## Hardware and data flow
 
-### Highlights
+{% include labmonitor-photos.liquid %}
 
-- Recognizes **4 working states** (F1 = 0.885) and regresses the **continuous rotor speed** (mean error about 5% of full speed) in parallel.
-- Runs in real time on **NVIDIA Jetson** with **TensorRT** and has been operating long-term.
-- Integrated with the open-source **Home Assistant** platform and a web dashboard that provide status alerts and instrument reservations.
-- Deployed and in use at the **School of Life Sciences, Shanghai Jiao Tong University**.
+1. **Surface-mounted sensing unit.** It houses multiple sensors, including a microphone and a magnetometer. Each sensor’s status can be viewed in real time.
+2. **Jetson edge computer.** It receives the sensor streams and runs the recognition model locally with TensorRT, producing a state classification and speed estimate.
+3. **Home Assistant dashboard.** It shows live instrument status and supports alerts and reservations.
 
-### My role
+## Demo {#demo}
 
-Designed the back-end recognition algorithms and developed the Home Assistant front-end pages (2026 to present).
+{% include labmonitor-video.liquid %}
+
+## Results and my role
+
+- Identifies **four working states** (F1 **0.885**) and estimates continuous rotor speed (mean error about **5% of full speed**).
+- I designed the recognition algorithms and developed the Home Assistant interface, from receiving model outputs to displaying the instrument state.

@@ -1,25 +1,31 @@
 ---
 layout: page
 lang: zh-CN
-title: 实验室仪器监测
+title: 实验室大型设备管理
 permalink: /zh/projects/labmonitor/
-description: 用外置声学和磁场传感器监测共享仪器，在边缘设备实时运行，已在上海交通大学部署。
-img: assets/img/projects/labmonitor_system.png
+description: 使用贴附式多传感器采集信号，由 Jetson 在边缘端实时识别共享仪器的运行状态。
+img: assets/img/projects/labmonitor-sensors.jpg
 project_card: true
 importance: 3
 ---
 
-高速冷冻离心机等共享仪器多为封闭的商用设备，管理人员和使用者难以远程查看运行状态。系统通过外置麦克风和磁力计采集电机与压缩机运行时的声学信号和低频磁场变化，在无需改装仪器的情况下估计**工作状态和实时转速**。
+**2026 年 2–8 月** · 已在上海交通大学生命科学技术学院部署。
 
-{% include figure.liquid loading="eager" path="assets/img/projects/labmonitor_system.png" alt="实验室仪器监测系统流程示意图" class="img-fluid rounded z-depth-1" zoomable=true %}
+高速冷冻离心机等大型共享仪器往往缺少远程状态接口。我们利用电机和压缩机工作时产生的声音与低频磁场变化，实时识别仪器的运行状态并估计转速。传感器贴在设备表面即可采集信号，仪器内部无需改装。
 
-### 系统与部署
+## 硬件与数据流程
 
-- 同时识别 **4 种工作状态**（F1 为 0.885）和估计**连续转速**（平均误差约为满转速的 5%）。
-- 在 **NVIDIA Jetson** 上通过 **TensorRT** 实时运行。
-- 接入 **Home Assistant** 和网页监测面板，提供状态提醒和预约功能。
-- 已在**上海交通大学生命科学技术学院**部署并使用。
+{% include labmonitor-photos.liquid %}
 
-### 我的贡献
+1. **贴附式传感器。** 采集单元集成麦克风、磁力计等多种传感器，可实时查看各传感器的状态。
+2. **Jetson 边缘计算设备。** 接收传感器数据，通过 TensorRT 在本地运行识别模型，输出运行状态类别和转速估计。
+3. **Home Assistant 面板。** 展示仪器运行状态，并提供状态提醒和预约功能。
 
-负责后台识别算法设计和 Home Assistant 前端页面开发（2026 年至今）。
+## 演示视频 {#demo}
+
+{% include labmonitor-video.liquid %}
+
+## 实验结果与我的贡献
+
+- 可识别 **4 种工作状态**（F1 为 **0.885**），同时估计连续转速（平均误差约为满转速的 **5%**）。
+- 我负责识别算法设计和 Home Assistant 前端开发，将模型输出接入监测面板。
