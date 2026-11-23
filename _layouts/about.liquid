@@ -10,13 +10,10 @@ layout: default
     </div>
     <div class="home-bio">
       <p class="home-summary">{{ page.summary }}</p>
-      {% assign cv_url = '/cv/' %}
-      {% if is_chinese %}{% assign cv_url = '/zh/cv/' %}{% endif %}
+      {% assign scholar_url = site.data.socials.scholar_userid | prepend: 'https://scholar.google.com/citations?user=' %}
       <ul class="home-contact">
-        <li><a href="mailto:{{ site.data.socials.email }}">{% if is_chinese %}邮件{% else %}Email{% endif %}</a></li>
-        <li><a href="https://scholar.google.com/citations?hl=zh-CN&amp;user={{ site.data.socials.scholar_userid }}">{% if is_chinese %}谷歌学术{% else %}Google Scholar{% endif %}</a></li>
-        <li><a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a></li>
-        <li><a href="{{ cv_url | relative_url }}">{% if is_chinese %}简历与下载{% else %}CV and downloads{% endif %}</a></li>
+        <li><a href="mailto:{{ site.data.socials.email | escape }}">{{ site.data.socials.email | escape }}</a></li>
+        <li><a href="{{ scholar_url | escape }}">{{ scholar_url | escape }}</a></li>
       </ul>
     </div>
     <div class="home-portrait">

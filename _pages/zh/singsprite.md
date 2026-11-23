@@ -50,6 +50,6 @@ importance: 2
 
 ### 我的贡献
 
-学生第一作者。
+协助实现系统，并参与实验数据的采集与分析。论文署名为学生第一作者。
 
 [下载论文 PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})

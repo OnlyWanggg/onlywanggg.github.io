@@ -63,6 +63,6 @@ The system depends on an appliance producing a usable acoustic signature. Recogn
 
 ### My role
 
-First student author.
+I helped implement the system and contributed to experimental data collection and analysis. I am the first student author.
 
 [Download PDF]({{ '/assets/pdf/SingSprite_SenSys2026.pdf' | relative_url }})
