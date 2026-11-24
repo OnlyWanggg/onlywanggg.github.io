@@ -17,7 +17,8 @@ metrics:
   - { value: "5 × 4", label: "chargers × phones" }
   - { value: "20 cm", label: "sensing range" }
 actions:
-  - { label: "Paper PDF", url: /assets/pdf/MagHarp_IMWUT2026.pdf, icon: "fa-solid fa-file-pdf", primary: true }
+  - { label: "Watch demo", url: "#demo", icon: "fa-solid fa-play", primary: true }
+  - { label: "Paper PDF", url: /assets/pdf/MagHarp_IMWUT2026.pdf, icon: "fa-solid fa-file-pdf" }
   - { label: "ACM Digital Library", url: "https://doi.org/10.1145/3831984", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
@@ -31,6 +32,10 @@ actions:
 <div class="caption">
     While driving, an incoming call or a route prompt needs a quick decision. The driver performs a gesture above the charging pad; MagHarp senses it through the charging signals and triggers the action on the phone or the infotainment system.
 </div>
+
+## Demo {#demo}
+
+{% include video-figure.liquid src="/assets/video/magharp-demo.mp4" poster="/assets/img/demos/magharp-demo.jpg" duration="0:17" label="MagHarp demo video" caption="Hand gestures above the wireless charger and the resulting live signal." %}
 
 ### Why
 

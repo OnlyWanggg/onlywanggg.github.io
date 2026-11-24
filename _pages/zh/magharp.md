@@ -19,13 +19,18 @@ metrics:
   - { value: "5 × 4", label: "充电器 × 手机" }
   - { value: "20 cm", label: "感知范围" }
 actions:
-  - { label: "论文 PDF", url: /assets/pdf/MagHarp_IMWUT2026.pdf, icon: "fa-solid fa-file-pdf", primary: true }
+  - { label: "观看演示", url: "#demo", icon: "fa-solid fa-play", primary: true }
+  - { label: "论文 PDF", url: /assets/pdf/MagHarp_IMWUT2026.pdf, icon: "fa-solid fa-file-pdf" }
   - { label: "ACM 论文原文", url: "https://doi.org/10.1145/3831984", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
 **MagHarp** 将车内已有的无线充电板用作近场电磁传感器。驾驶员可以在充电板上方做手势，接听电话或处理导航提示，无需操作触屏，也无需改装充电器或手机。{% cite wang2026magharp %} 论文于 2026 年 9 月发表。
 
 {% include figure.liquid loading="eager" path="assets/img/projects/magharp_teaser.png" alt="MagHarp 车载手势交互示意图" class="img-fluid rounded z-depth-1" zoomable=true %}
+
+## 演示视频 {#demo}
+
+{% include video-figure.liquid src="/assets/video/magharp-demo.mp4" poster="/assets/img/demos/magharp-demo.jpg" duration="0:17" label="MagHarp 无线充手势交互演示" caption="在无线充电器上方做手势，观察实时信号变化。" %}
 
 ### 工作原理
 
