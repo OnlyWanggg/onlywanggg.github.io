@@ -56,6 +56,15 @@ sections:
 
 # Video cards. Paths are site-relative; `link` gets the /zh prefix on Chinese pages.
 demos:
+  - video: /assets/video/magharp-demo.mp4
+    poster: /assets/img/demos/magharp-demo.jpg
+    duration: "0:17"
+    tag: { en: UbiComp 2026 · paper demo, zh: UbiComp 2026 · 论文演示 }
+    title: { en: MagHarp wireless charging gestures, zh: MagHarp 无线充手势交互 }
+    desc:
+      en: See how mid-air gestures above a wireless charging pad change its electromagnetic signal in real time.
+      zh: 在无线充电器上方做悬空手势，观察电磁信号如何实时变化。
+    link: /projects/magharp/#demo
   - video: /assets/video/singsprite-demo.mp4
     poster: /assets/img/demos/singsprite-demo.jpg
     orientation: portrait
