@@ -35,7 +35,7 @@ actions:
 
 ## Demo {#demo}
 
-{% include video-figure.liquid src="/assets/video/magharp-demo.mp4" poster="/assets/img/demos/magharp-demo.jpg" duration="0:17" label="MagHarp demo video" caption="Hand gestures above the wireless charger and the resulting live signal." %}
+{% include video-figure.liquid src="/assets/video/magharp-demo.mp4?v=261125" poster="/assets/img/demos/magharp-demo.jpg?v=261125" duration="0:29" label="MagHarp demo video" caption="Hand gestures above the wireless charger and the resulting live signal." %}
 
 ### Why
 

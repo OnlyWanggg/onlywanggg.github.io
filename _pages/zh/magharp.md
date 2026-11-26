@@ -30,7 +30,7 @@ actions:
 
 ## 演示视频 {#demo}
 
-{% include video-figure.liquid src="/assets/video/magharp-demo.mp4" poster="/assets/img/demos/magharp-demo.jpg" duration="0:17" label="MagHarp 无线充手势交互演示" caption="在无线充电器上方做手势，观察实时信号变化。" %}
+{% include video-figure.liquid src="/assets/video/magharp-demo.mp4?v=261125" poster="/assets/img/demos/magharp-demo.jpg?v=261125" duration="0:29" label="MagHarp 无线充手势交互演示" caption="在无线充电器上方做手势，观察实时信号变化。" %}
 
 ### 工作原理
 

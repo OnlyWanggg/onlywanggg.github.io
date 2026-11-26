@@ -56,9 +56,9 @@ sections:
 
 # Video cards. Paths are site-relative; `link` gets the /zh prefix on Chinese pages.
 demos:
-  - video: /assets/video/magharp-demo.mp4
-    poster: /assets/img/demos/magharp-demo.jpg
-    duration: "0:17"
+  - video: /assets/video/magharp-demo.mp4?v=261125
+    poster: /assets/img/demos/magharp-demo.jpg?v=261125
+    duration: "0:29"
     tag: { en: UbiComp 2026 · paper demo, zh: UbiComp 2026 · 论文演示 }
     title: { en: MagHarp wireless charging gestures, zh: MagHarp 无线充手势交互 }
     desc:
