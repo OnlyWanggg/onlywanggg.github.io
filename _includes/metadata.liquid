@@ -20,6 +20,12 @@
 
 <!-- Standard metadata -->
 <meta charset="utf-8">
+{% if page.url == '/404.html' or page.url == '/zh/404.html' %}
+<meta name="robots" content="noindex">
+{% endif %}
+{% if page.url == '/404.html' %}
+<script>if(location.pathname.indexOf("/zh/")===0&&location.pathname!=="/zh/404.html")location.replace("/zh/404.html")</script>
+{% endif %}
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <title>
