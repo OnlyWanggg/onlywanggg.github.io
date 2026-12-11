@@ -30,7 +30,11 @@ actions:
 
 ## 演示视频 {#demo}
 
-{% include video-figure.liquid src="/assets/video/magharp-demo.mp4?v=261125" poster="/assets/img/demos/magharp-demo.jpg?v=261125" duration="0:29" label="MagHarp 无线充手势交互演示" caption="在无线充电器上方做手势，观察实时信号变化。" %}
+第一段视频展示在无线充电器上方做手势时的实时电磁信号变化与识别结果；第二段视频偏重用户体验，展示通过隔空手势操控模拟车机界面（音乐播放与切歌、唤醒语音助手以及接听/挂断模拟来电）。
+
+{% include video-figure.liquid src="/assets/video/magharp-demo.mp4?v=261125" poster="/assets/img/demos/magharp-demo.jpg?v=261125" duration="0:29" label="MagHarp 无线充实时信号与手势识别演示" caption="信号视角：在无线充电器上方做手势，观察实时信号变化。" id="demo-signal" %}
+
+{% include video-figure.liquid src="/assets/video/magharp-car-demo.mp4" poster="/assets/img/demos/magharp-car-demo.jpg" duration="1:12" label="MagHarp 模拟车机交互演示" caption="用户体验视角：通过无线充电板上方隔空手势控制模拟车机的音乐播放、语音助手与模拟来电。" id="demo-car" %}
 
 ### 工作原理
 

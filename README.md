@@ -27,7 +27,7 @@ Source of [Weiyi Wang's academic homepage](https://onlywanggg.github.io/) and it
 - **结构**：`_layouts/default.liquid`（页头、页脚、视频弹窗）、`about.liquid`（首页）、`page.liquid`（普通页面头部）、`project.liquid`（项目页）、`bib.liquid`（论文卡片），组件在 `_includes/`（`header`、`footer`、`page-band`、`section-head`、`demo-card`、`demo-dialog`、`project-card`、`news`、`awards`、`video-figure`）。
 - **字体**：标题 Space Grotesk、标签与数字 JetBrains Mono，均为 SIL OFL 1.1 授权，仅含拉丁字符子集（共约 60 KB），放在 `assets/tech/fonts/`（附许可证）；中文使用系统字体。
 - **样式文件不经过 PurgeCSS**：`assets/tech/` 不在 `purgecss.config.js` 的 `assets/css/*.css` 范围内，运行时才出现的类名不会被删掉。
-- **演示视频**：`singsprite-demo.mp4`、`smart-equipment-demo.mp4` 来自导师主页（lanqing-sjtu.github.io/academic）的 Demo 栏目；后者原为 HEVC，已转为浏览器通用的 H.264 720p。`labmonitor-demo.mp4` 为自己录制的离心机演示。
+- **演示视频**：`magharp-demo.mp4` 为无线充实时电磁信号与识别演示，`magharp-car-demo.mp4` 为面向用户的模拟车机交互演示；`singsprite-demo.mp4`、`smart-equipment-demo.mp4` 来自导师主页（lanqing-sjtu.github.io/academic）的 Demo 栏目；后者原为 HEVC，已转为浏览器通用的 H.264 720p。`labmonitor-demo.mp4` 为自己录制的离心机演示。
 
 ## 中英文内容
 

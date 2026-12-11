@@ -17,7 +17,7 @@ metrics:
   - { value: "5 × 4", label: "chargers × phones" }
   - { value: "20 cm", label: "sensing range" }
 actions:
-  - { label: "Watch demo", url: "#demo", icon: "fa-solid fa-play", primary: true }
+  - { label: "Watch demos", url: "#demo", icon: "fa-solid fa-play", primary: true }
   - { label: "Paper PDF", url: /assets/pdf/MagHarp_IMWUT2026.pdf, icon: "fa-solid fa-file-pdf" }
   - { label: "ACM Digital Library", url: "https://doi.org/10.1145/3831984", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
@@ -33,9 +33,13 @@ actions:
     While driving, an incoming call or a route prompt needs a quick decision. The driver performs a gesture above the charging pad; MagHarp senses it through the charging signals and triggers the action on the phone or the infotainment system.
 </div>
 
-## Demo {#demo}
+## Demos {#demo}
 
-{% include video-figure.liquid src="/assets/video/magharp-demo.mp4?v=261125" poster="/assets/img/demos/magharp-demo.jpg?v=261125" duration="0:29" label="MagHarp demo video" caption="Hand gestures above the wireless charger and the resulting live signal." %}
+The first video shows the live electromagnetic signal changes and classifier output above the wireless charger; the second is a user-facing demo controlling a simulated in-car infotainment interface (music playback, voice assistant, and incoming calls).
+
+{% include video-figure.liquid src="/assets/video/magharp-demo.mp4?v=261125" poster="/assets/img/demos/magharp-demo.jpg?v=261125" duration="0:29" label="MagHarp signal and gesture recognition demo" caption="Signal view: hand gestures above the wireless charger and the resulting live signal." id="demo-signal" %}
+
+{% include video-figure.liquid src="/assets/video/magharp-car-demo.mp4" poster="/assets/img/demos/magharp-car-demo.jpg" duration="1:12" label="MagHarp simulated in-car infotainment demo" caption="User-facing infotainment demo: controlling simulated music playback, voice assistant, and incoming calls via mid-air gestures above the wireless charger." id="demo-car" %}
 
 ### Why
 

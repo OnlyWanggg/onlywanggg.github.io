@@ -64,7 +64,16 @@ demos:
     desc:
       en: See how mid-air gestures above a wireless charging pad change its electromagnetic signal in real time.
       zh: 在无线充电器上方做悬空手势，观察电磁信号如何实时变化。
-    link: /projects/magharp/#demo
+    link: /projects/magharp/#demo-signal
+  - video: /assets/video/magharp-car-demo.mp4
+    poster: /assets/img/demos/magharp-car-demo.jpg
+    duration: "1:12"
+    tag: { en: UbiComp 2026 · user demo, zh: UbiComp 2026 · 车机体验演示 }
+    title: { en: MagHarp simulated in-car control, zh: MagHarp 模拟车机交互演示 }
+    desc:
+      en: User-facing walkthrough controlling a simulated infotainment screen—music playback, voice assistant, and incoming calls—with mid-air gestures above the charger.
+      zh: 面向用户的实机演示：在无线充电板上方隔空手势控制模拟车机的音乐播放、语音助手与来电操作。
+    link: /projects/magharp/#demo-car
   - video: /assets/video/singsprite-demo.mp4
     poster: /assets/img/demos/singsprite-demo.jpg
     orientation: portrait
