@@ -390,6 +390,7 @@ filtered_bibtex_keywords:
     author_role_en,
     author_role_zh,
     ccf,
+    intl_rank,
     abstract,
     additional_info,
     altmetric,

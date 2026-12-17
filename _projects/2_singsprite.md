@@ -8,9 +8,10 @@ permalink: /projects/singsprite/
 related_publications: true
 badges:
   - { label: "SenSys 2026", tone: venue }
-  - { label: "CCF-B", tone: accent }
+  - { label: "CORE A*", tone: accent }
   - { label: "First student author" }
   - { label: "Oral · SenSys 2026", tone: warm }
+  - { label: "CCF-B" }
 metrics:
   - { value: "0.95", label: "F1, 100 appliances" }
   - { value: "0.92", label: "F1, 8 device types" }

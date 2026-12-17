@@ -57,12 +57,12 @@ cv:
           - Longyuan Ge
           - Leo Linqian Gan
           - Guangtao Xue
-        journal: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026, CCF A, first author)"
+        journal: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026, JCR Q1, CSRankings, first author; CCF A)"
         date: 2026-09
         doi: 10.1145/3831984
         # shown on the web page only (RenderCV prints authors / journal / DOI itself)
         url: https://doi.org/10.1145/3831984
-        publisher: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026, CCF A, first author)"
+        publisher: "Proc. ACM IMWUT, Vol. 10, No. 3, Article 164 (UbiComp 2026, JCR Q1, CSRankings, first author; CCF A)"
         summary: "**Weiyi Wang**, Lanqing Yang, Guo Yu, Qinfei Fan, Jeffery Wu, Longyuan Ge, Leo Linqian Gan, Guangtao Xue"
 
       - title: "SingSprite: Non-Tactile Appliance Interaction for the Blind through Power-Supply Acoustic Signatures"
@@ -74,11 +74,11 @@ cv:
           - Yi-Chao Chen
           - Guangtao Xue
           - Ahmad Ali
-        journal: "ACM/IEEE SenSys 2026 (CCF B, first student author), pp. 933-946, Saint-Malo, France"
+        journal: "ACM/IEEE SenSys 2026 (CORE A*, CSRankings, first student author; CCF B), pp. 933-946, Saint-Malo, France"
         date: 2026-05
         doi: 10.1145/3774906.3800505
         url: https://doi.org/10.1145/3774906.3800505
-        publisher: "ACM/IEEE SenSys 2026 (CCF B, first student author), pp. 933-946, Saint-Malo, France"
+        publisher: "ACM/IEEE SenSys 2026 (CORE A*, CSRankings, first student author; CCF B), pp. 933-946, Saint-Malo, France"
         summary: "Lanqing Yang, **Weiyi Wang**, Yongzhao Zhang, Yixin Liu, Yi-Chao Chen, Guangtao Xue, Ahmad Ali"
 
     Conference Presentations:
@@ -89,7 +89,7 @@ cv:
       - name: "MagHarp: In-Car Mid-Air Gesture Interaction by Repurposing Wireless Chargers"
         start_date: 2024-12
         end_date: 2026-06
-        summary: "First author, ACM IMWUT / UbiComp 2026 (CCF A)"
+        summary: "First author, ACM IMWUT / UbiComp 2026 (JCR Q1, CSRankings; CCF A)"
         highlights:
           - "Designed a low-cost seat retrofit (conductive fabric on the seat surface) that turns the driver's body into a near-field antenna, capturing hand-induced perturbations of Qi charging signals without modifying the charger or the phone."
           - "Built a pipeline of background subtraction, harmonic band selection and multi-band stitching, followed by a lightweight CNN-BiLSTM that recognizes 7 gestures (swipe, press, etc.)."
@@ -98,7 +98,7 @@ cv:
       - name: "SingSprite: Non-Tactile Appliance Interaction for Blind Users"
         start_date: 2024-12
         end_date: 2025-09
-        summary: "First student author, ACM/IEEE SenSys 2026 (CCF B)"
+        summary: "First student author, ACM/IEEE SenSys 2026 (CORE A*, CSRankings; CCF B)"
         highlights:
           - "Phones and smartwatches identify nearby appliances and their working states from the high-frequency hum of their power supplies, with voice and vibration feedback; no tags or retrofitting needed."
           - "VMD-based noise removal, an FCN-BLSTM autoencoder for low-sampling-rate microphones, and a multi-stage LSTM (HumNet) for joint appliance and state recognition."

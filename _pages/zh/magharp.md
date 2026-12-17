@@ -11,6 +11,7 @@ related_publications: true
 badges:
   - { label: "IMWUT / UbiComp 2026", tone: venue }
   - { label: "CCF A 类", tone: accent }
+  - { label: "JCR Q1" }
   - { label: "第一作者" }
   - { label: "口头报告 · UbiComp/ISWC 2026", tone: warm }
 metrics:

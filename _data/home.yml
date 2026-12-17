@@ -24,7 +24,7 @@ hero:
 stats:
   - value: "2"
     label: { en: Peer-reviewed papers, zh: 篇同行评审论文 }
-    note: { en: IMWUT (CCF-A) · SenSys (CCF-B), zh: IMWUT（CCF A）· SenSys（CCF B） }
+    note: { en: "IMWUT (JCR Q1, CCF-A) · SenSys (CORE A*, CCF-B)", zh: "IMWUT（CCF A · JCR Q1）· SenSys（CCF B · CORE A*）" }
   - value: "2"
     label: { en: Oral talks, zh: 次会议口头报告 }
     note: { en: UbiComp/ISWC 2026 · SenSys 2026, zh: UbiComp/ISWC 2026 · SenSys 2026 }

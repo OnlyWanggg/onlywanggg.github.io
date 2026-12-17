@@ -8,9 +8,10 @@ permalink: /projects/magharp/
 related_publications: true
 badges:
   - { label: "IMWUT / UbiComp 2026", tone: venue }
-  - { label: "CCF-A", tone: accent }
+  - { label: "JCR Q1", tone: accent }
   - { label: "First author" }
   - { label: "Oral · UbiComp/ISWC 2026", tone: warm }
+  - { label: "CCF-A" }
 metrics:
   - { value: "97.6%", label: "accuracy, 7 gestures" }
   - { value: "3,500", label: "gesture samples" }

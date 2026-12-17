@@ -5,7 +5,7 @@
   Extra BibTeX fields (hidden from the BibTeX view via filtered_bibtex_keywords):
     system            system name shown above the title (e.g. MagHarp)
     tldr_en/_zh       one-sentence summary
-    author_role_en/_zh, ccf, talk_en/_zh   chips
+    author_role_en/_zh, intl_rank, ccf, talk_en/_zh   chips
     demo, demo_orientation                 video opened in the demo player
     preprint = {true} compact card for arXiv preprints
 {% endcomment %}
@@ -38,13 +38,21 @@
   <div class="pub-body">
     <ul class="chip-row pub-chips">
       <li class="chip chip-venue">{{ entry.abbr }} {{ entry.year }}</li>
-      {% if entry.ccf %}<li class="chip chip-accent">CCF-{{ entry.ccf }}</li>{% endif %}
+      {% if zh %}
+        {% if entry.ccf %}<li class="chip chip-accent">CCF-{{ entry.ccf }}</li>{% endif %}
+        {% if entry.intl_rank %}<li class="chip">{{ entry.intl_rank }}</li>{% endif %}
+      {% else %}
+        {% if entry.intl_rank %}<li class="chip chip-accent">{{ entry.intl_rank }}</li>{% endif %}
+      {% endif %}
       {% if entry.author_role_en %}
         <li class="chip">{% if zh %}{{ entry.author_role_zh }}{% else %}{{ entry.author_role_en }}{% endif %}</li>
       {% endif %}
       {% if entry.talk_en %}
         <li class="chip chip-warm"><i class="fa-solid fa-microphone" aria-hidden="true"></i>{% if zh %}{{ entry.talk_zh }}{% else %}{{ entry.talk_en }}{% endif %}</li>
       {% endif %}
+      {% unless zh %}
+        {% if entry.ccf %}<li class="chip">CCF-{{ entry.ccf }}</li>{% endif %}
+      {% endunless %}
     </ul>
 
     {% if entry.system %}<span class="pub-system">{{ entry.system }}</span>{% endif %}

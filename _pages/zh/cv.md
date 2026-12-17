@@ -27,8 +27,8 @@ toc:
 
 ## 代表论文
 
-- **MagHarp**，第一作者，Proc. ACM IMWUT 第 10 卷第 3 期，文章 164（UbiComp 2026，CCF A 类），2026 年 9 月发表。[DOI](https://doi.org/10.1145/3831984)
-- **SingSprite**，学生第一作者，ACM/IEEE SenSys 2026（CCF B 类），933–946 页，2026 年 5 月发表。[DOI](https://doi.org/10.1145/3774906.3800505)
+- **MagHarp**，第一作者，Proc. ACM IMWUT 第 10 卷第 3 期，文章 164（UbiComp 2026，CCF A 类 / JCR Q1 / CSRankings），2026 年 9 月发表。[DOI](https://doi.org/10.1145/3831984)
+- **SingSprite**，学生第一作者，ACM/IEEE SenSys 2026（CCF B 类 / CORE A\* / CSRankings），933–946 页，2026 年 5 月发表。[DOI](https://doi.org/10.1145/3774906.3800505)
 
 在 2026 年 10 月上海 UbiComp / ISWC 和 5 月法国圣马洛 SenSys 分别上台汇报 MagHarp 和 SingSprite。
 

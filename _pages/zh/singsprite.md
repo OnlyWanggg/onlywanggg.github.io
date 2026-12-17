@@ -11,6 +11,7 @@ related_publications: true
 badges:
   - { label: "SenSys 2026", tone: venue }
   - { label: "CCF B 类", tone: accent }
+  - { label: "CORE A*" }
   - { label: "学生第一作者" }
   - { label: "口头报告 · SenSys 2026", tone: warm }
 metrics:

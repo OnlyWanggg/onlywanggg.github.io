@@ -10,7 +10,7 @@ Source of [Weiyi Wang's academic homepage](https://onlywanggg.github.io/) and it
 | 首页首屏头衔与简介 | `_pages/about.md`、`_pages/zh/about.md` 的 `subtitle`、`summary`；头像 `assets/img/prof_pic.jpg` |
 | 首页其余内容：一句话定位、研究方向标签、要点数字、演示视频卡片、教育与实习、主要荣誉、学生工作 | `_data/home.yml`（中英文写在同一条目的 `en` / `zh` 里） |
 | 首页联系方式（邮箱、Google Scholar） | `_data/socials.yml` |
-| 论文列表 | 同行评审论文 `_bibliography/papers.bib`，预印本 `_bibliography/preprints.bib`。`system` 是标题上方的系统名，`tldr_en` / `tldr_zh` 是一句话摘要，`talk_en` / `talk_zh` 是报告标签，`demo` 是演示视频；`website` 指向站内项目页，`doi` 对应 ACM 原文，`ccf`、`author_role_*`、`month` 控制标签与日期 |
+| 论文列表 | 同行评审论文 `_bibliography/papers.bib`，预印本 `_bibliography/preprints.bib`。`system` 是标题上方的系统名，`tldr_en` / `tldr_zh` 是一句话摘要，`talk_en` / `talk_zh` 是报告标签，`demo` 是演示视频；`website` 指向站内项目页，`doi` 对应 ACM 原文，`intl_rank`（英文页置顶的国际公认等级）、`ccf`（中文页置顶、英文页置后）、`author_role_*`、`month` 控制标签与日期 |
 | 新闻 | `_news/` 下每条一个 `.md` 文件（英文正文 + `content_zh`） |
 | 项目页 | 英文 `_projects/`，中文 `_pages/zh/*.md`。front matter 的 `badges`（标签）、`metrics`（指标条）、`actions`（按钮）由 `_layouts/project.liquid` 渲染；图片放 `assets/img/projects/`，视频放 `assets/video/`，用 `{% include video-figure.liquid src=... %}` 插入 |
 | 获奖页（中英文奖项名称和年份） | `_data/awards.yml`；CV 的奖项摘要独立维护 |
