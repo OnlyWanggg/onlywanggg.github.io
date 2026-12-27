@@ -1,4 +1,8 @@
 # Venue badges shown next to each publication (key = the `abbr` field in papers.bib).
+"IEEE TMC":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7755
+  color: "#00629b"
+
 "IMWUT":
   url: https://dl.acm.org/journal/imwut
   color: "#1f5fa8"

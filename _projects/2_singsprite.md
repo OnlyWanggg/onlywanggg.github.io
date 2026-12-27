@@ -21,9 +21,10 @@ actions:
   - { label: "Watch demo", url: "#demo", icon: "fa-solid fa-play", primary: true }
   - { label: "Paper PDF", url: /assets/pdf/SingSprite_SenSys2026.pdf, icon: "fa-solid fa-file-pdf" }
   - { label: "ACM Digital Library", url: "https://doi.org/10.1145/3774906.3800505", icon: "fa-solid fa-arrow-up-right-from-square" }
+  - { label: "Journal Extension (IEEE TMC)", url: "https://doi.org/10.1109/TMC.2026.3765964", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
-Touchscreen appliances give blind users no tactile feedback, and it is hard for them to tell whether a device is on or which program it is running. **SingSprite** lets a smartphone or smartwatch recognize nearby appliances and their working states from the high-frequency "humming" that their power-supply modules emit, and reports back through voice and vibration {% cite yang2026singsprite %}. Published in May 2026.
+Touchscreen appliances give blind users no tactile feedback, and it is hard for them to tell whether a device is on or which program it is running. **SingSprite** lets a smartphone or smartwatch recognize nearby appliances and their working states from the high-frequency "humming" that their power-supply modules emit, and reports back through voice and vibration {% cite yang2026singsprite %}. Published in May 2026, with an extended journal version (**PowerWhisper**) published in *IEEE Transactions on Mobile Computing* in December 2026 {% cite yang2026powerwhisper %}.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">

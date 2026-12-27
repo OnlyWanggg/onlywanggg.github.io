@@ -5,7 +5,7 @@
 - path: /publications/
   en: Publications
   zh: 论文
-  keywords: 发表 学术成果 research publications ACM IMWUT UbiComp SenSys CCF arXiv preprint 预印本 EMGesture ClawGuard wireless charger 无线充电 电磁侧信道 EM side channel
+  keywords: 发表 学术成果 research publications ACM IMWUT UbiComp SenSys IEEE TMC Transactions on Mobile Computing PowerWhisper CCF arXiv preprint 预印本 EMGesture ClawGuard wireless charger 无线充电 电磁侧信道 EM side channel 开关电源 SMPS
 - path: /projects/
   en: Projects
   zh: 项目
@@ -21,7 +21,7 @@
 - path: /news/
   en: News and conference talks
   zh: 动态与会议报告
-  keywords: 新闻 口头报告 口头汇报 上台 会议照片 上海 UbiComp ISWC SenSys Saint-Malo 圣马洛 oral presentation
+  keywords: 新闻 口头报告 口头汇报 上台 会议照片 上海 UbiComp ISWC SenSys Saint-Malo 圣马洛 oral presentation IEEE TMC PowerWhisper 论文发表
 - path: /projects/magharp/
   en: MagHarp
   zh: MagHarp · 车载隔空手势
@@ -29,7 +29,7 @@
 - path: /projects/singsprite/
   en: SingSprite
   zh: SingSprite · 家电听觉感知
-  keywords: SenSys 家电 开关电源 声学 盲人 无障碍 appliance accessibility acoustic 学生第一作者 demo 演示 视频 video
+  keywords: SenSys IEEE TMC PowerWhisper 家电 开关电源 SMPS 声学 盲人 无障碍 appliance accessibility acoustic 学生第一作者 demo 演示 视频 video
 - path: /projects/labmonitor/
   en: Lab-Instrument Management
   zh: 实验室大型设备管理

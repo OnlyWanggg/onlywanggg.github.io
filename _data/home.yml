@@ -22,9 +22,9 @@ hero:
     - { en: Ubiquitous computing & HCI, zh: 普适计算与人机交互 }
 
 stats:
-  - value: "2"
+  - value: "3"
     label: { en: Peer-reviewed papers, zh: 篇同行评审论文 }
-    note: { en: "IMWUT (JCR Q1, CCF-A) · SenSys (CORE A*, CCF-B)", zh: "IMWUT（CCF A · JCR Q1）· SenSys（CCF B · CORE A*）" }
+    note: { en: "IEEE TMC (JCR Q1, CCF-A) · IMWUT (JCR Q1, CCF-A) · SenSys (CORE A*, CCF-B)", zh: "IEEE TMC（CCF A · 中科院 1 区 Top）· IMWUT（CCF A · JCR Q1）· SenSys（CCF B · CORE A*）" }
   - value: "2"
     label: { en: Oral talks, zh: 次会议口头报告 }
     note: { en: UbiComp/ISWC 2026 · SenSys 2026, zh: UbiComp/ISWC 2026 · SenSys 2026 }
@@ -39,8 +39,8 @@ sections:
   pubs:
     title: { en: Publications, zh: 论文 }
     sub:
-      en: Peer-reviewed papers first, then preprints. Titles open the project pages.
-      zh: 先列同行评审论文，再列预印本。点击标题进入项目页。
+      en: Peer-reviewed papers first, then preprints. Titles open the project page or paper.
+      zh: 先列同行评审论文，再列预印本。点击标题查看项目页或论文原文。
   preprints: { en: Preprints, zh: 预印本 }
   demos:
     title: { en: Demos & Systems, zh: 演示与系统 }

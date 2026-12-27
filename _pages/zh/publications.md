@@ -3,7 +3,7 @@ layout: page
 lang: zh-CN
 title: 论文
 permalink: /zh/publications/
-description: 同行评审论文与预印本，按时间倒序。点击标题查看项目介绍，论文题名和摘要保留原文。
+description: 同行评审论文与预印本，按时间倒序。点击标题查看项目页或论文原文，论文题名和摘要保留原文。
 wide: true
 ---
 

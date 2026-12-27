@@ -47,6 +47,24 @@ cv:
         end_date: present
 
     Publications:
+      - title: "PowerWhisper: Listening to Power Supplies for Mobile Appliance Recognition in Accessible Smart Homes"
+        authors:
+          - Lanqing Yang
+          - Yongzhao Zhang
+          - "**Weiyi Wang**"
+          - Jingfeng Wu
+          - Yixin Liu
+          - Yi-Chao Chen
+          - Ahmad Ali
+          - Guangtao Xue
+        journal: "IEEE Transactions on Mobile Computing (Early Access, JCR Q1, first student author; CCF A, CAS Tier 1 Top), pp. 1-18"
+        date: 2026-12
+        doi: 10.1109/TMC.2026.3765964
+        # shown on the web page only (RenderCV prints authors / journal / DOI itself)
+        url: https://doi.org/10.1109/TMC.2026.3765964
+        publisher: "IEEE Transactions on Mobile Computing (Early Access, JCR Q1, first student author; CCF A, CAS Tier 1 Top), pp. 1-18"
+        summary: "Lanqing Yang, Yongzhao Zhang, **Weiyi Wang**, Jingfeng Wu, Yixin Liu, Yi-Chao Chen, Ahmad Ali, Guangtao Xue"
+
       - title: "Eyes-Free, Touch-Free, and Worry-Free: Repurposing Wireless Chargers for Safer In-Car Gesture Interaction"
         authors:
           - "**Weiyi Wang**"
@@ -95,10 +113,10 @@ cv:
           - "Built a pipeline of background subtraction, harmonic band selection and multi-band stitching, followed by a lightweight CNN-BiLSTM that recognizes 7 gestures (swipe, press, etc.)."
           - "Reached 97.6% average accuracy on 3,500 samples across 5 chargers and 4 phones."
 
-      - name: "SingSprite: Non-Tactile Appliance Interaction for Blind Users"
+      - name: "SingSprite / PowerWhisper: Non-Tactile Appliance Interaction for Blind Users"
         start_date: 2024-12
         end_date: 2025-09
-        summary: "First student author, ACM/IEEE SenSys 2026 (CORE A*, CSRankings; CCF B)"
+        summary: "First student author, ACM/IEEE SenSys 2026 (CORE A*, CSRankings; CCF B) & IEEE TMC 2026 (JCR Q1; CCF A)"
         highlights:
           - "Phones and smartwatches identify nearby appliances and their working states from the high-frequency hum of their power supplies, with voice and vibration feedback; no tags or retrofitting needed."
           - "VMD-based noise removal, an FCN-BLSTM autoencoder for low-sampling-rate microphones, and a multi-stage LSTM (HumNet) for joint appliance and state recognition."

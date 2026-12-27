@@ -27,6 +27,7 @@ toc:
 
 ## 代表论文
 
+- **PowerWhisper**，学生第一作者，IEEE Transactions on Mobile Computing（Early Access，CCF A 类 / 中科院 1 区 Top / JCR Q1），1–18 页，2026 年 12 月发表。[DOI](https://doi.org/10.1109/TMC.2026.3765964)
 - **MagHarp**，第一作者，Proc. ACM IMWUT 第 10 卷第 3 期，文章 164（UbiComp 2026，CCF A 类 / JCR Q1 / CSRankings），2026 年 9 月发表。[DOI](https://doi.org/10.1145/3831984)
 - **SingSprite**，学生第一作者，ACM/IEEE SenSys 2026（CCF B 类 / CORE A\* / CSRankings），933–946 页，2026 年 5 月发表。[DOI](https://doi.org/10.1145/3774906.3800505)
 
@@ -37,7 +38,7 @@ toc:
 ## 科研与工程项目
 
 - **[MagHarp]({{ '/zh/projects/magharp/' | relative_url }})** · 2024 年 12 月至 2026 年 6 月。设计导电布座椅原型，搭建信号处理和手势识别流程，在 3,500 个样本上对 7 种手势取得 97.6% 的平均准确率。
-- **[SingSprite]({{ '/zh/projects/singsprite/' | relative_url }})** · 2024 年 12 月至 2025 年 9 月。利用家电电源声识别设备及其工作状态，在 100 台家电上的端到端 F1 为 0.95，8 类移动设备的跨设备测试 F1 为 0.92。
+- **[SingSprite / PowerWhisper]({{ '/zh/projects/singsprite/' | relative_url }})** · 2024 年 12 月至 2025 年 9 月（期刊扩展于 2026 年 12 月发表）。利用家电电源声识别设备及其工作状态，在 100 台家电上的端到端 F1 为 0.95，8 类移动设备的跨设备测试 F1 为 0.92。
 - **[实验室大型设备管理]({{ '/zh/projects/labmonitor/' | relative_url }})** · 2026 年 2–8 月。设计后台识别算法并开发 Home Assistant 前端页面，系统已在上海交通大学生命科学技术学院部署。
 
 ## 奖项与荣誉

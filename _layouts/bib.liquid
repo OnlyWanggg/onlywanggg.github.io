@@ -117,7 +117,16 @@
         <a class="tbtn tbtn-sm" href="https://arxiv.org/pdf/{{ entry.arxiv }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>PDF</a>
       {% endif %}
       {% if entry.doi %}
-        <a class="tbtn tbtn-sm" href="https://doi.org/{{ entry.doi }}"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>{% if zh %}ACM 原文{% else %}ACM DL{% endif %}</a>
+        {% assign doi_label_en = 'DOI' %}
+        {% assign doi_label_zh = '论文原文' %}
+        {% if entry.doi contains '10.1145/' %}
+          {% assign doi_label_en = 'ACM DL' %}
+          {% assign doi_label_zh = 'ACM 原文' %}
+        {% elsif entry.doi contains '10.1109/' %}
+          {% assign doi_label_en = 'IEEE Xplore' %}
+          {% assign doi_label_zh = 'IEEE 原文' %}
+        {% endif %}
+        <a class="tbtn tbtn-sm" href="https://doi.org/{{ entry.doi }}"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>{% if zh %}{{ doi_label_zh }}{% else %}{{ doi_label_en }}{% endif %}</a>
       {% endif %}
       {% if entry.arxiv %}
         <a class="tbtn tbtn-sm" href="https://arxiv.org/abs/{{ entry.arxiv }}"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>arXiv</a>

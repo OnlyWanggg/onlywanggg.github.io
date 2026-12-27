@@ -23,9 +23,10 @@ actions:
   - { label: "观看演示", url: "#demo", icon: "fa-solid fa-play", primary: true }
   - { label: "论文 PDF", url: /assets/pdf/SingSprite_SenSys2026.pdf, icon: "fa-solid fa-file-pdf" }
   - { label: "ACM 论文原文", url: "https://doi.org/10.1145/3774906.3800505", icon: "fa-solid fa-arrow-up-right-from-square" }
+  - { label: "IEEE TMC 期刊版（PowerWhisper）", url: "https://doi.org/10.1109/TMC.2026.3765964", icon: "fa-solid fa-arrow-up-right-from-square" }
 ---
 
-触屏家电缺少触觉反馈，盲人用户往往难以判断设备是否开启或正在执行哪个程序。**SingSprite** 让手机和智能手表从电源模块发出的高频声中识别附近家电及其状态，并通过语音和振动反馈。{% cite yang2026singsprite %} 论文于 2026 年 5 月发表。
+触屏家电缺少触觉反馈，盲人用户往往难以判断设备是否开启或正在执行哪个程序。**SingSprite** 让手机和智能手表从电源模块发出的高频声中识别附近家电及其状态，并通过语音和振动反馈。{% cite yang2026singsprite %} 会议论文于 2026 年 5 月发表，期刊扩展版 **PowerWhisper** 于 2026 年 12 月在 *IEEE Transactions on Mobile Computing* 在线发表。{% cite yang2026powerwhisper %}
 
 {% include figure.liquid loading="eager" path="assets/img/projects/singsprite_teaser.png" alt="SingSprite 辅助家电交互示意图" class="img-fluid rounded z-depth-1" zoomable=true %}
 

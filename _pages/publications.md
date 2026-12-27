@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Peer-reviewed papers and preprints, newest first. Select a title for the project page.
+description: Peer-reviewed papers and preprints, newest first. Select a title for the project page or paper.
 nav: true
 nav_zh: 论文
 nav_order: 2
