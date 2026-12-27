@@ -36,26 +36,26 @@ html = f"""<!doctype html>
 <meta charset="utf-8">
 <title>王唯逸 · 个人简历</title>
 <style>
-@page {{ size: A4; margin: 11mm 14mm; }}
+@page {{ size: A4; margin: 9.5mm 13mm; }}
 body {{
-  font: 9.7pt/1.42 "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font: 9.3pt/1.38 "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif;
   color: #172237;
   margin: 0;
 }}
-h1 {{ font-size: 23pt; margin: 0; line-height: 1.2; letter-spacing: .06em; }}
-header {{ margin-bottom: 2.8mm; }}
-header p {{ font-size: 9pt; margin-top: 1.1mm; }}
+h1 {{ font-size: 21.5pt; margin: 0; line-height: 1.18; letter-spacing: .06em; }}
+header {{ margin-bottom: 2.2mm; }}
+header p {{ font-size: 8.6pt; margin-top: 1mm; }}
 h2 {{
-  font-size: 11.5pt;
+  font-size: 11pt;
   color: #213b63;
   border-bottom: 1px solid #cbd6e6;
-  margin: 2.4mm 0 1.05mm;
-  padding-bottom: .35mm;
+  margin: 2.1mm 0 0.9mm;
+  padding-bottom: .3mm;
   break-after: avoid;
 }}
-p, ul {{ margin: 0 0 1mm; }}
+p, ul {{ margin: 0 0 0.85mm; }}
 ul {{ padding-left: 4.8mm; }}
-li {{ margin-bottom: .45mm; break-inside: avoid; }}
+li {{ margin-bottom: .38mm; break-inside: avoid; }}
 a {{ color: #213b63; text-decoration: none; }}
 </style>
 </head>
